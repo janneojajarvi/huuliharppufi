@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Huuliharpun rakenne ja toiminta"
 type: "page"
-description: "Huuliharpun rakenne ja toiminta"
+description: "Huuliharpun rakenne ja toiminta: diatonisen 10-reikäisen bluesharpun kuoret, kampa, kielilevyt ja kielet sekä äänen syntyminen."
 ---
 
 ### HUULIHARPUN RAKENNE

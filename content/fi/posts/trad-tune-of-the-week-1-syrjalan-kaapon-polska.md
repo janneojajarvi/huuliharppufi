@@ -1,7 +1,7 @@
 ---
 title: "Trad. tune of the week 1: Syrjälän Kaapon polska"
 type: "post"
-description: "https://youtu.be/YxYCGdTowl0"
+description: "Viikon perinnekappale: Syrjälän Kaapon polska huuliharpulla soitettuna. Trad. tune of the week -sarjan kansanmusiikkivideo bluesharpulla."
 ---
 
 https://youtu.be/YxYCGdTowl0

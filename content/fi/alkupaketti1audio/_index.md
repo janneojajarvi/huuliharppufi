@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Alkupaketti 1 ääninäytteet"
 type: "page"
-description: "<div style=font-family: -apple-system, BlinkMacSystemFont, sans-serif;max-width: 100%;color: <p style=font-weight: bold;font-size:"
+description: "Vasta-alkajan materiaalipaketti 1:n ääninäytteet: asteikko- ja sävelkulkuharjoitukset, junaimitaatio, komppiharjoitukset ja ensimmäiset kappaleet."
 ---
 
 <div style="font-family: -apple-system, BlinkMacSystemFont, sans-serif;max-width: 100%;color: #333;line-height: 1.6">

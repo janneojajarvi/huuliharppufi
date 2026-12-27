@@ -1,7 +1,7 @@
 ---
 title: "Uusi huuliharppuopaskirja julkaistu! / New harmonica book published!"
 type: "post"
-description: "<img src=/huuliharppufi/wp-content/uploads/2022/01/komulainen-ojajarvi-turpahotlan-ensitahdit4913997483244498255861.jpg alt= class"
+description: "In English below. Uusi huuliharppukirja Turpahöylän ensitahdit - Huuliharpun alkeet ja ohjelmistoa on nyt julkaistu. Ohjelmistoltaan runsaan opaskirjan ovat."
 ---
 
 <img src="/huuliharppufi/wp-content/uploads/2022/01/komulainen-ojajarvi-turpahotlan-ensitahdit4913997483244498255861.jpg" alt="" class="wp-image-1609" />

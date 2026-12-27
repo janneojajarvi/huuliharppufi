@@ -1,4 +1,4 @@
 ---
 title: "Tietoa-huuliharpusta"
-description: "Tietoa aiheesta Tietoa-huuliharpusta - Huuliharppu.fi"
+description: "Tietoa huuliharpusta: huuliharppumallit, viritysjärjestelmät, rakenne ja toiminta sekä vinkkejä soittimen hankintaan."
 ---

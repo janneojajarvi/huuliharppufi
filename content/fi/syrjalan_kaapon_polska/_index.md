@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Trad. tune of the week 1: Syrjälän Kaapon polska"
 type: "page"
-description: "https://youtu.be/YxYCGdTowl0"
+description: "Viikon perinnekappale: Syrjälän Kaapon polska huuliharpulla soitettuna. Trad. tune of the week -sarjan kansanmusiikkivideo bluesharpulla."
 ---
 
 https://youtu.be/YxYCGdTowl0

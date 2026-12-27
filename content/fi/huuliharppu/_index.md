@@ -1,7 +1,7 @@
 ---
 title: "Huuliharppu"
 type: "page"
-description: "[Huuliharpun rakenne ja toiminta](/huuliharppufi/huuliharpun-rakenne-ja-toiminta/)"
+description: "Tietoa huuliharpusta: rakenne ja toiminta, huuliharppumallit, viritysjärjestelmät, ostovinkit, oppimateriaali ja soittotekniikka."
 ---
 
 [Huuliharpun rakenne ja toiminta](/huuliharppufi/huuliharpun-rakenne-ja-toiminta/)

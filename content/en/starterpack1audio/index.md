@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Starterpack1audio"
 type: "page"
-description: "<div style=font-family: -apple-system, BlinkMacSystemFont, sans-serif;max-width: 100%;color:"
+description: "Audio samples for the beginner harmonica starter pack: scale and melody exercises, train imitation, comping and ornament exercises and first tunes."
 ---
 
 <div style="font-family: -apple-system, BlinkMacSystemFont, sans-serif;max-width: 100%;color: #333;line-height: 1.6">

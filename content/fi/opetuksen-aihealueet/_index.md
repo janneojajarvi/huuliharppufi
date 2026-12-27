@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Opetuksen aihealueet"
 type: "page"
-description: "<div class=entry-content>"
+description: "Huuliharpputunnit räätälöidään oppilaan tarpeiden ja kiinnostuksen mukaan. Tässä mahdollisia opetuksen aihealueita. Soittotekniikka: – yksiääninen soitto."
 ---
 
 <div class="entry-content">

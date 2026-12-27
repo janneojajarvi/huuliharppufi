@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Tietoja"
 type: "page"
-description: "<p class=has-text-align-left>Visitors will want to know who is on the other side of the page. Use this space to write about yourse"
+description: "Tietoja Huuliharppu.fi-sivustosta ja sen tekijästä, huuliharppusoittaja ja -opettaja Janne Ojajärvestä."
 robots: "noindex"
 ---
 

@@ -3,7 +3,7 @@ title: "Tue huuliharppu.fi -sivuston ylläpitoa ostamalla pdf-nuottipaketteja"
 type: "post"
 date: "2026-02-05"
 draft: false
-description: "[**Vasta-alkajan materiaalipaketti**](https://payhip.com/b/JOqEo)"
+description: "Vasta-alkajan materiaalipaketti PDF-muodossa oleva paketti sisältää kuvia, tekstimuotoisia ohjeita, nuotteja, nuotinlukuohjeita ja ääninäytteet kaikkiin."
 ---
 
 [**Vasta-alkajan materiaalipaketti**](https://payhip.com/b/JOqEo)

@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Harptune test"
 type: "page"
-description: "https://codepen.io/Janne-Ojaj-rvi/pen/MYjXBLV"
+description: "HarpTuneFinder-työkalun testisivu huuliharpulla soitettavien kansanmusiikkikappaleiden ja tabulatuurien etsimiseen."
 ---
 
 https://codepen.io/Janne-Ojaj-rvi/pen/MYjXBLV

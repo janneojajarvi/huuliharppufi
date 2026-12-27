@@ -1,7 +1,7 @@
 ---
 title: "Trad. tune of the week 6: Polonessa Spoof"
 type: "post"
-description: "https://youtu.be/KMhJRoIteEU"
+description: "Viikon perinnekappale: Polonessa Spoof huuliharpulla soitettuna. Trad. tune of the week -sarjan kansanmusiikkivideo bluesharpulla."
 ---
 
 https://youtu.be/KMhJRoIteEU

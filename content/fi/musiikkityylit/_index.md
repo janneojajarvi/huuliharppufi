@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Musiikkityylit"
 type: "page"
-description: "Suomalainen kansanmusiikki:"
+description: "Huuliharpun musiikkityylejä esimerkein: suomalainen kansanmusiikki, borduunasoitto, blues, rock, ruotsalainen polska ja valssi."
 ---
 
 Suomalainen kansanmusiikki:

@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Alkupaketti 3 ääninäytteet"
 type: "page"
-description: "<div style=font-family:sans-serif;max-width:100%;color:"
+description: "Materiaalipaketti 3:n ääninäytteet: huuliharpun taivutusharjoituksia, Amazing Grace ja Suvivirsi taivutuksilla sekä blueslickejä harjoitteluun."
 ---
 
 <div style="font-family:sans-serif;max-width:100%;color:#333;line-height:1.5">

@@ -1,7 +1,7 @@
 ---
 title: "Trad. tune of the week 11: Haudanmaan menuetti"
 type: "post"
-description: "https://youtu.be/QxXIUpz6m_s"
+description: "Viikon perinnekappale: Haudanmaan menuetti huuliharpulla soitettuna. Trad. tune of the week -sarjan kansanmusiikkivideo bluesharpulla."
 ---
 
 https://youtu.be/QxXIUpz6m_s

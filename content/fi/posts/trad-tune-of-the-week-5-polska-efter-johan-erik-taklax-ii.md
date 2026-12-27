@@ -1,7 +1,7 @@
 ---
 title: "Trad. tune of the week 5: Polska efter Johan Erik Taklax II"
 type: "post"
-description: "https://youtu.be/-u8khjXxjlc"
+description: "Viikon perinnekappale: Polska efter Johan Erik Taklax II huuliharpulla soitettuna. Trad. tune of the week -sarjan kansanmusiikkivideo bluesharpulla."
 ---
 
 https://youtu.be/-u8khjXxjlc

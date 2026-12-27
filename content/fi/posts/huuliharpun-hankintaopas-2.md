@@ -1,7 +1,7 @@
 ---
 title: "Huuliharpun hankintaopas"
 type: "post"
-description: "https://youtu.be/G5rWhpVk-qY"
+description: "Opas ensimmäisen huuliharpun hankintaan soittoharrastuksen aloittavalle. Minkälainen huuliharppu vasta-alkajan olisi hyvä ostaa? Video on osa videosarjaa,."
 ---
 
 https://youtu.be/G5rWhpVk-qY

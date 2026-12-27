@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Interaktiivinen taivutustyökalu perustaivutuksilla"
 type: "page"
-description: "Interaktiivinen apuväline taivutusten harjoitteluun"
+description: "Interaktiivinen taivutustyökalu huuliharpulle: harjoittele perustaivutuksia ja näe bluesharpun taivutusäänet sävelkartalla."
 ---
 
 {{< bendingtool2_fi >}}

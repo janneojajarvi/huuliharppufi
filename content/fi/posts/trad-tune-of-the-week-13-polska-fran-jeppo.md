@@ -1,7 +1,7 @@
 ---
 title: "Trad. tune of the week 13: Polska från Jeppo"
 type: "post"
-description: "https://youtu.be/kL9kpKKHh8c"
+description: "Viikon perinnekappale: Polska från Jeppo huuliharpulla soitettuna. Trad. tune of the week -sarjan kansanmusiikkivideo bluesharpulla."
 ---
 
 https://youtu.be/kL9kpKKHh8c

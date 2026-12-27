@@ -3,7 +3,7 @@ type: "page"
 draft: false
 title: "Video of the month 12/2026"
 date: "2026-11-30"
-description: "https://youtu.be/wOHvr8DJtXA?si=Y8zMEUttQJZvPEiK"
+description: "Video of the month 12/2026: kuukauden huuliharppuvideo Janne Ojajärveltä. Harmonica video of the month from Huuliharppu.fi."
 ---
 
 https://youtu.be/wOHvr8DJtXA?si=Y8zMEUttQJZvPEiK

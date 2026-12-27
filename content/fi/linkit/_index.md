@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Linkit"
 type: "page"
-description: "[Huuliharpun kustomoijat ja korjaajat](/huuliharppufi/huuliharpun-kustomoijat/)"
+description: "Huuliharppulinkkejä: kustomoijat ja korjaajat, harjoitteluohjelmat, kuunteluvinkit, Suomen huuliharpistit ry ja opetussivustoja."
 ---
 
 [Huuliharpun kustomoijat ja korjaajat](/huuliharppufi/huuliharpun-kustomoijat/)

@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Artikkelit"
 type: "page"
-description: "This is an example of a page. Unlike posts, which are displayed on your blog’s front page in the order they’re published, pages ar"
+description: "Huuliharppu.fi:n artikkelit: huuliharpunsoiton opetusta, oppimateriaalia, hankintaoppaita ja perinnekappaleita kaikentasoisille."
 robots: "noindex"
 ---
 

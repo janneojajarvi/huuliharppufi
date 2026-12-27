@@ -1,7 +1,7 @@
 ---
 title: "Äänitteitä / Recordings"
 type: "post"
-description: "Bobby Leecan &amp; Robert Cooksey: Vol 1 (1924-1927).<br>Bobby Leecan &amp; Robert Cooksey: Vol 2 (1927-1928).<br>Sonny Terry: Har"
+description: "Äänitteitä, joilla huuliharppua kuullaan: vanhoja julkaisuja kuten Bobby Leecan & Robert Cooksey ja Sonny Terry sekä uudempia levyjä."
 ---
 
 **Vanhat julkaisut / Old records: **

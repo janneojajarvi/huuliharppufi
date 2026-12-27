@@ -3,7 +3,7 @@ type: "page"
 draft: false
 title: "Trad. tune of the week 11: Haudanmaan menuetti"
 date: "2020-06-04"
-description: "https://youtu.be/QxXIUpz6m\_s"
+description: "Viikon perinnekappale: Haudanmaan menuetti huuliharpulla soitettuna. Trad. tune of the week -sarjan kansanmusiikkivideo bluesharpulla."
 ---
 
 https://youtu.be/QxXIUpz6m\_s

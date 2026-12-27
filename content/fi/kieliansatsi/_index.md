@@ -3,7 +3,7 @@ draft: false
 date: 2023-01-01T00:00:00+02:00
 title: "Kieliansatsi"
 type: "page"
-description: "KIELIANSATSI (engl. tongue blocking)"
+description: "Kieliansatsi (tongue blocking): kielellä peitetään muut reiät, jolloin melodiasoiton ohessa voi komppata soinnuilla ja soittaa pariääniä."
 ---
 
 KIELIANSATSI (engl. tongue blocking)

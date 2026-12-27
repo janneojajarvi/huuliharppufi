@@ -1,7 +1,7 @@
 ---
 title: "Trad. tune of the week 12: A-duurimarssi"
 type: "post"
-description: "https://youtu.be/odIdScu-mFw"
+description: "Viikon perinnekappale: A-duurimarssi huuliharpulla soitettuna. Trad. tune of the week -sarjan kansanmusiikkivideo bluesharpulla."
 ---
 
 https://youtu.be/odIdScu-mFw

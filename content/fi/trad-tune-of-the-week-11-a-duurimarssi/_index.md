@@ -3,7 +3,7 @@ type: "page"
 draft: false
 title: "Trad. tune of the week 11: A-duurimarssi"
 date: "2020-06-11"
-description: "https://youtu.be/odIdScu-mFw"
+description: "Viikon perinnekappale: A-duurimarssi huuliharpulla soitettuna. Trad. tune of the week -sarjan kansanmusiikkivideo bluesharpulla."
 ---
 
 https://youtu.be/odIdScu-mFw

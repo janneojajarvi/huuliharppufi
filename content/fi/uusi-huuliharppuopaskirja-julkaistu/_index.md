@@ -3,7 +3,7 @@ type: "page"
 draft: false
 title: "Uusi huuliharppuopaskirja julkaistu! / New harmonica book published!"
 date: "2022-01-17"
-description: "![](/huuliharppufi/wp-content/uploads/2022/01/komulainen-ojajarvi-turpahotlan-ensitahdit4913997483244498255861.jpg)"
+description: "In English below. Uusi huuliharppukirja Turpahöylän ensitahdit - Huuliharpun alkeet ja ohjelmistoa on nyt julkaistu. Ohjelmistoltaan runsaan opaskirjan ovat."
 ---
 
 ![](/huuliharppufi/wp-content/uploads/2022/01/komulainen-ojajarvi-turpahotlan-ensitahdit4913997483244498255861.jpg)

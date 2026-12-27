@@ -1,7 +1,7 @@
 ---
 title: "Huuliharpunsoiton alkeet"
 type: "post"
-description: "https://youtu.be/X_i3uXSuOaY"
+description: "Opetusvideo huuliharpunsoiton alkeisiin. Tässä videossa opetellaan soittamaan huuliharpusta yksittäinen sävel soinnun sijaan. Video tarjoaa vinkkejä."
 ---
 
 https://youtu.be/X_i3uXSuOaY
