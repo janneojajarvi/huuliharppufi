@@ -7,7 +7,7 @@ description: "Huuliharppu.fi on suomalainen huuliharppusivusto, jolta löydät t
 
 Huuliharppu.fi on suomalainen huuliharppusivusto, jolta löydät tietoa huuliharpunsoitosta, soittimien huollosta ja säädöstä sekä oppimateriaalia ja tietoa soitonopetuksesta.
 
-<b>Video of the month</b>
+<h2>Kuukauden video</h2>
 <div id="monthly-video-container" style="margin: 20px 0;">
 <!-- Kuukauden video latautuu tähän -->
 </div>

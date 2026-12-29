@@ -1,0 +1,214 @@
+/* Huuliharppu.fi — typografia ja hierarkia (kohta 4, 29.12.2026)
+   Yksi otsikkofontti (serif) ja yksi leipätekstifontti (sans),
+   yksi korostusväri (oranssi) päätoimintoihin ja korostuksiin. */
+
+:root {
+  --font-heading: athelas, georgia, "Times New Roman", serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --ink: #1a1a1a;
+  --body-text: #2b2b2b;
+  --muted: #595959;
+  --accent: #e67e22;
+  --accent-hover: #ed8936;
+  --accent-dark: #a85408; /* oranssi tekstinä valkoisella (kontrasti) */
+  --card-border: #e7e1d8;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--body-text);
+}
+
+::selection {
+  background: #fbe3c5;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent-hover);
+  outline-offset: 2px;
+}
+
+/* --- Leipäteksti ---------------------------------------------------- */
+/* Mobiilissa 18 px (ennen 20 px harmaana), työpöydällä ennallaan 20 px.
+   Väri tummempi kuin aiempi mid-gray (#555). */
+.site-copy {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: var(--body-text);
+}
+
+@media screen and (min-width: 60em) {
+  .site-copy {
+    font-size: 1.25rem;
+  }
+}
+
+.site-copy p {
+  margin: 0 0 1.1em;
+}
+
+.site-copy li {
+  margin-bottom: 0.35em;
+}
+
+.site-copy ul,
+.site-copy ol {
+  padding-left: 1.4em;
+  margin: 0 0 1.1em;
+}
+
+.site-copy strong {
+  color: var(--ink);
+}
+
+.site-copy a {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  text-decoration-thickness: 1px;
+}
+
+.site-copy a:hover,
+.site-copy a:focus {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+}
+
+.site-copy blockquote {
+  font-family: var(--font-heading);
+  font-style: italic;
+  color: var(--muted);
+  border-left: 4px solid var(--accent);
+  margin: 1.5em 0;
+  padding: 0.2em 0 0.2em 1em;
+}
+
+.site-copy hr {
+  border: none;
+  border-top: 1px solid var(--card-border);
+  margin: 2em 0;
+}
+
+/* --- Otsikkohierarkia ----------------------------------------------- */
+.site-copy h1,
+.site-copy h2,
+.site-copy h3 {
+  font-family: var(--font-heading);
+  color: var(--ink);
+  line-height: 1.15;
+}
+
+.site-copy h1 {
+  font-size: clamp(2rem, 6vw, 3rem);
+  margin: 0 0 0.6em;
+}
+
+.site-copy h2 {
+  font-size: clamp(1.55rem, 4.5vw, 2.1rem);
+  margin: 1.6em 0 0.55em;
+}
+
+.site-copy h3 {
+  font-size: clamp(1.3rem, 3.5vw, 1.6rem);
+  margin: 1.4em 0 0.5em;
+}
+
+.site-copy h4 {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  margin: 1.3em 0 0.45em;
+}
+
+/* Ensimmäinen otsikko ei tarvitse ylätilaa */
+.site-copy > h1:first-child,
+.site-copy > h2:first-child {
+  margin-top: 0;
+}
+
+/* --- Etusivun artikkelinostot --------------------------------------- */
+.post-card {
+  border: 1px solid var(--card-border);
+  border-top: 3px solid var(--accent);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  padding: 1.25rem 1.25rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.post-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.45rem, 4vw, 1.8rem);
+  line-height: 1.2;
+  margin: 0 0 0.35rem;
+}
+
+.post-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.post-title a:hover,
+.post-title a:focus {
+  color: var(--accent-dark);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.15em;
+}
+
+.post-date {
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.9rem;
+}
+
+.post-summary p:last-child {
+  margin-bottom: 0;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 0.9rem;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--accent-dark);
+  text-decoration: none;
+  padding: 0.35rem 0.6rem;
+  margin-left: -0.6rem;
+  border-radius: 6px;
+}
+
+.read-more:hover,
+.read-more:focus {
+  color: var(--ink);
+  background: #fdf0e2;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.15em;
+}
+
+/* --- Sivupalkki ------------------------------------------------------ */
+.sidebar-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* --- Kuukauden video ------------------------------------------------- */
+#monthly-video-container iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 6px;
+  display: block;
+}
