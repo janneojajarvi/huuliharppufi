@@ -10,67 +10,50 @@ Huuliharpulle on olemassa muutamia erilaisia nuottimerkintöjä. Nämä ns. tabu
 
 Tässä muutamia erilaisia esimerkkejä tabulatuurimerkintätavoista:
 
-**Merkintätapa 1:**
+### Merkintätapa 1:
 
-+ (plus) = puhallus
+- + (plus) = puhallus
+- - (miinus) = imu
+- numerot 1-8 = reiän numero
+- ' = 1/2 sävelaskeleen taivutus
+- " = 1 sävelaskeleen taivutus
 
-- (miinus) = imu
 
-numerot 1-8 = reiän numero
+**Esimerkiksi:**
 
-' = 1/2 sävelaskeleen taivutus
 
-" = 1 sävelaskeleen taivutus
+- +4 = reiän 4 puhallus
+- -3" = 1 sävelaskeleen imutaivutus reiästä 3
 
-esim.
+### Merkintätapa 2:
 
-+4 = reiän 4 puhallus
+- (pelkkä numero) = puhallus
+- - (miinus) = imu
+- numerot 1-8 = reiän numero
+- ' = 1/2 sävelaskeleen taivutus
+- " = 1 sävelaskeleen taivutus
 
--3" = 1 sävelaskeleen imutaivutus reiästä 3
 
-**Merkintätapa 2:**
+**Esimerkiksi:**
 
-(pelkkä numero) = puhallus
 
-- (miinus) = imu
+- 4 = reiän 4 puhallus
+- -3" = yhden kokonaisen sävelaskeleen imutaivutus reiästä 3
 
-numerot 1-8 = reiän numero
+### Merkintätapa 3:
 
-' = 1/2 sävelaskeleen taivutus
+- ↑ = puhallus
+- ↓ = imu
+- numerot 1-8 = reiän numero
+- <img src="/huuliharppufi/wp-content/uploads/2015/10/taivutusnuoli1kuva.jpg" alt="taivutusnuoli1kuva" class="wp-image-144" style="max-width: 40px; height: auto;" /> = 1/2 sävelaskeleen taivutus
+- <img src="/huuliharppufi/wp-content/uploads/2015/10/taivutusnuoli2kuva.jpg" alt="taivutusnuoli2kuva" class="wp-image-143" style="max-width: 40px; height: auto;" /> = 1 sävelaskeleen taivutus
 
-" = 1 sävelaskeleen taivutus
 
-esim.
+**Esimerkiksi:**
 
-4 = reiän 4 puhallus
 
--3" = yhden kokonaisen sävelaskeleen imutaivutus reiästä 3
-
-**Merkintätapa 3:**
-
-↑ = puhallus
-
-↓ = imu
-
-numerot 1-8 = reiän numero
-
-<img src="/huuliharppufi/wp-content/uploads/2015/10/taivutusnuoli1kuva.jpg" alt="taivutusnuoli1kuva" class="wp-image-144" style="max-width: 40px; height: auto;" />
-
-= 1/2 sävelaskeleen taivutus
-
-<img src="/huuliharppufi/wp-content/uploads/2015/10/taivutusnuoli2kuva.jpg" alt="taivutusnuoli2kuva" class="wp-image-143" style="max-width: 40px; height: auto;" />
-
-= 1 sävelaskeleen taivutus
-
-esim.
-
-<img src="/huuliharppufi/wp-content/uploads/2015/10/puhallusnuoli_aukko4.jpg" alt="puhallusnuoli" class="wp-image-145" style="max-width: 40px; height: auto;" />
-
-= reiän 4 puhallus
-
-<img src="/huuliharppufi/wp-content/uploads/2015/10/puhallusnuoli_aukko4.jpg" alt="imutaivutusnuoli" class="wp-image-145" style="max-width: 40px; height: auto;" />
-
-= 1 sävelaskeleen imutaivutus reiästä 3
+- <img src="/huuliharppufi/wp-content/uploads/2015/10/puhallusnuoli_aukko4.jpg" alt="puhallusnuoli" class="wp-image-145" style="max-width: 40px; height: auto;" /> = reiän 4 puhallus
+- <img src="/huuliharppufi/wp-content/uploads/2015/10/puhallusnuoli_aukko4.jpg" alt="imutaivutusnuoli" class="wp-image-145" style="max-width: 40px; height: auto;" /> = 1 sävelaskeleen imutaivutus reiästä 3
 
 Jos nuottien lukemisen oppiminen kuitenkin kiinnostaa, niin tässä kuvassa on yleisimpien nuottien pituudet pähkinänkuoressa:
 
@@ -91,12 +74,12 @@ Jos nuottien lukemisen oppiminen kuitenkin kiinnostaa, niin tässä kuvassa on y
 
 <hr class="wp-block-separator has-alpha-channel-opacity" />
 
-Lisää oppimateriaalia nuottien luvun oppimiseen:
+### Lisää oppimateriaalia nuottien luvun oppimiseen
 
-[https://peda.net/aanekoski/perusopetus/atk-tuki/oppiaineet2/gbip/musiikin-teoriaa](https://peda.net/aanekoski/perusopetus/atk-tuki/oppiaineet2/gbip/musiikin-teoriaa)
+[Peda.net: musiikin teoriaa](https://peda.net/aanekoski/perusopetus/atk-tuki/oppiaineet2/gbip/musiikin-teoriaa)
 
-Lähteet:
+### Lähteet
 
-Jouko Kyhälä &amp; Jimmy Träskelin. 2009. Pelti polskia laulaa – Kansanmusiikkia blues-huuliharpulla. Kaustinen: Kansanmusiikki-instituutti.
+Jouko Kyhälä & Jimmy Träskelin. 2009. Pelti polskia laulaa – Kansanmusiikkia blues-huuliharpulla. Kaustinen: Kansanmusiikki-instituutti.
 
 Janne Ojajärvi. 2011- alkaen. Muistiinpanot käytännön opetustyöstä.

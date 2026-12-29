@@ -10,9 +10,9 @@ Janne Ojajärven soittotuntien tilanne 6.7.2026 -&gt; uusille oppilaille tilaa 1
 
 Lisätietoa Janne Ojajärven soittotunneista [**tästä linkistä.**](/huuliharppufi/oppitunnit/)
 
-<p style="font-style: italic; font-weight: 500;">Haluatko oppia huuliharpun perusteet, syventyä improvisaatioon tai hallita vaativat tekniikat, kuten <strong>bendaukset</strong> ja <strong>ylitaivutukset</strong>? Opetan kaiken tasoisia soittajia aloittelijoista edistyneisiin harrastajiin.</p>
+<p>Haluatko oppia huuliharpun perusteet, syventyä improvisaatioon tai hallita vaativat tekniikat, kuten <strong>bendaukset</strong> ja <strong>ylitaivutukset</strong>? Opetan kaiken tasoisia soittajia aloittelijoista edistyneisiin harrastajiin.</p>
 
-<p style="font-style: italic; font-weight: 500;">Voit varata yksittäisiä tunteja tai pidempiä opetuskokonaisuuksia. Opetus tapahtuu joko etänä videopuhelun välityksellä tai sopimuksen mukaan kasvotusten.</p>
+<p>Voit varata yksittäisiä tunteja tai pidempiä opetuskokonaisuuksia. Opetus tapahtuu joko etänä videopuhelun välityksellä tai sopimuksen mukaan kasvotusten.</p>
 
 <p>Sähköposti: ojajarvijanne (at) gmail piste com</p>
 

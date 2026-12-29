@@ -6,31 +6,24 @@ type: "page"
 description: "Harmonica links: interactive harp charts, HarpTuneFinder, Nordic folk jam tunes, overbend resources and recommended harmonica learning sites."
 ---
 
-[Interactive HarpChart](/huuliharppufi/en/interactive-harmonica-map/)
+## On this site
 
-[Interactive Bending & Overbend Chart tool](/huuliharppufi/en/bendingtool/)
+- [Interactive HarpChart](/huuliharppufi/en/interactive-harmonica-map/)
+- [Interactive Bending & Overbend Chart tool](/huuliharppufi/en/bendingtool/)
+- [HarpTuneFinder](/huuliharppufi/en/harptunefinder/)
 
-[HarpTuneFinder](/huuliharppufi/en/harptunefinder)
+## Learning and resources
 
-Nordic folk music jam songs for harmonica: http://jamihuuliharppu.wordpress.com/
+- [JamiHuuliharppu](http://jamihuuliharppu.wordpress.com/) – Nordic folk music jam songs for harmonica
+- [Overblow.com](http://overblow.com/) – tips, tricks and videos for studying overbend techniques
+- [BluesHarmonica.com](http://www.bluesharmonica.com/) – David Barrett's site
+- [Wikibooks: Harmonica – Advance techniques](https://en.wikibooks.org/wiki/Harmonica/Advance_techniques) – site about advanced harmonica techniques
 
-Tips, tricks and videos for studying overbend techniques: http://overblow.com/
+## Spare parts for harmonicas
 
-David Barrett’s Bluesharmonica.com: www.bluesharmonica.com/
+- [Hohner C-Shop](http://www.hohner-cshop.de/en/home/?cur=0&lang=1)
+- [Brendan Power](http://www.brendan-power.com/harmonicas-twin.php)
 
-Site about advanced harmonica techniques:
-https://en.wikibooks.org/wiki/Harmonica/Advance_techniques
+## Other links
 
-&nbsp;
-
-**Spare parts for harmonicas:**
-
-Hohner cs-shop: http://www.hohner-cshop.de/en/home/?cur=0&amp;lang=1
-
-Brendan Power: http://www.brendan-power.com/harmonicas-twin.php
-
-&nbsp;
-
-**Other links:**
-
-Online information package and playing guide for overtone flutes (aka itkähuilu, sälgflöjt, seljefløyte, pikkvile): http://www.overtoneflute.fi
+- [OvertoneFlute.fi](http://www.overtoneflute.fi) – online information package and playing guide for overtone flutes (aka pitkähuilu, sälgflöjt, seljefløyte, pikkvile)

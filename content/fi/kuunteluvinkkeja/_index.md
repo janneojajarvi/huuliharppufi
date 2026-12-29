@@ -8,11 +8,9 @@ description: "Tälle sivulle on sekalainen lista äänitteistä, jossa huuliharp
 
 Tälle sivulle on sekalainen lista äänitteistä, jossa huuliharppua voi kuulla oleellisessa roolissa eri musiikkityyleissä. Lista päivittyy sitä mukaa kun niitä keretään päivittää.
 
-&nbsp;
+## Äänitteitä
 
-### Äänitteitä / Recordings
-
-**Vanhat julkaisut / Old records:**
+### Vanhat julkaisut
 * Bobby Leecan & Robert Cooksey: Vol 1 (1924-1927).
 * Bobby Leecan & Robert Cooksey: Vol 2 (1927-1928).
 * Sonny Terry: Harmonica and Vocal Solos.
@@ -24,7 +22,7 @@ Tälle sivulle on sekalainen lista äänitteistä, jossa huuliharppua voi kuulla
 * Jazz Gillum: Blues by Jazz Gillum Singing and Playing His Harmonica.
 * Rhythm Willie: The Greatest Harp Player You Never Heard.
 
-**Chicago-blues:**
+### Chicago-blues
 * Sonny Boy Williamson I (John Lee): The Right Kind of Life.
 * Sonny Boy Williamson II (Rice Miller): The Real Folk Blues / More Real Folk Blues.
 * Sonny Boy Williamson II (Rice Miller): Keep It to Ourselves.
@@ -37,7 +35,7 @@ Tälle sivulle on sekalainen lista äänitteistä, jossa huuliharppua voi kuulla
 * James Cotton: 100% Cotton.
 * Eri esittäjiä: Chicago/The Blues/Today! (CD box set).
 
-**Blues, rock, pop:**
+### Blues, rock, pop
 * Paul Butterfield: East-West.
 * John Mayall: The Turning Point.
 * Manfred Mann: Groovin’ With the Manfreds.
@@ -51,7 +49,7 @@ Tälle sivulle on sekalainen lista äänitteistä, jossa huuliharppua voi kuulla
 * Blues Traveler: Travelogue: Blues Traveler Classics.
 * Hot Tuna: Hot Tuna.
 
-**Kromaattinen huuliharppu / Chromatic harmonica:**
+### Kromaattinen huuliharppu
 * Larry Adler: Golden Era Vols. 1&2.
 * Tommy Reilly: Harmonica Concertos & Virtuoso Works.
 * Toots Thielemans: Man Bites Harmonica!
@@ -59,7 +57,7 @@ Tälle sivulle on sekalainen lista äänitteistä, jossa huuliharppua voi kuulla
 * Mike Turk: A Little Taste of Cannonball.
 * Hermine Deurloo: Welling
 
-**Etno ja kansanmusiikki / Ethno, World, Folk music:**
+### Etno ja kansanmusiikki
 * Aimo Mantere: Huuliharppumestarin matkassa
 * Erkki Vihinen: Huuliharpun mestari
 * Hazmat Modine: Bahamut.
@@ -97,7 +95,7 @@ Tälle sivulle on sekalainen lista äänitteistä, jossa huuliharppua voi kuulla
 * Trio Globo: Steering By The Stars
 * Turkka & Paalanen: Halituli
 
-**Blues 2000-luvulla / Blues 2000->**
+### Blues 2000-luvulla
 * Steve Guyger & Paul Oscher: Living Legends: Deep in the Blues.
 * Paul Oscher: Alone With The Blues.
 * Joe Filisko & Eric Noden: IC Special.
@@ -108,7 +106,7 @@ Tälle sivulle on sekalainen lista äänitteistä, jossa huuliharppua voi kuulla
 * Jason Ricci: Done With the Devil.
 * Bullfrog Brown: With Steve Lury.
 
-**Suomalaista huuliharpismia / Finnish Harmonica:**
+### Suomalaista huuliharpismia
 * Aimo Mantere: Huuliharppumestarin matkassa
 * Erkki Vihinen: Huuliharpun mestari
 * Kielibasso: Suomalaista huuliharppumusiikkia.

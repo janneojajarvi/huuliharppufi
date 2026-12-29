@@ -6,43 +6,31 @@ type: "page"
 description: "Huuliharppulinkkejä: kustomoijat ja korjaajat, harjoitteluohjelmat, kuunteluvinkit, Suomen huuliharpistit ry ja opetussivustoja."
 ---
 
-[Huuliharpun kustomoijat ja korjaajat](/huuliharppufi/huuliharpun-kustomoijat/)
+## Tällä sivustolla
 
-[Harjoittelun tuoeksi ohjelmia](/huuliharppufi/oppimateriaali/harjoittelun-tueksi-ohjelmia/)
+- [Huuliharpun kustomoijat ja korjaajat](/huuliharppufi/huuliharpun-kustomoijat/)
+- [Harjoittelun tueksi ohjelmia](/huuliharppufi/oppimateriaali/harjoittelun-tueksi-ohjelmia/)
+- [Kuunteluvinkkejä](/huuliharppufi/kuunteluvinkkeja/)
 
-[Kuunteluvinkkejä](/huuliharppufi/kuunteluvinkkeja/)
+## Huuliharppusivustoja ja opetusta
 
-Suomen huuliharpistit ry: [http://www.suomenhuuliharpistit.fi/](http://www.suomenhuuliharpistit.fi/)
+- [Suomen huuliharpistit ry](http://www.suomenhuuliharpistit.fi/)
+- [JamiHuuliharppu](http://jamihuuliharppu.wordpress.com/) – pohjoismaisen kansanmusiikin jamikappaleita huuliharpulle
+- [Folkmunspel.se](http://www.folkmunspel.se/) – kattava tietopaketti ruotsalaisen kansanmusiikin soitosta blueshuuliharpulla
+- [Overblow.com](http://overblow.com/) – tietoa, vinkkejä ja videoita huuliharpun säätämisestä ylitaivutuksia varten
+- [BluesHarmonica.com](http://www.bluesharmonica.com/) – David Barrettin opetussivusto
+- [Harmonica.com](https://www.harmonica.com/) – maailman ehkä tunnetuin huuliharppusivusto
+- [LearnTheHarmonica.com](https://www.learntheharmonica.com/) – Liam Wardin huuliharppusivusto
+- [ModernBluesHarmonica.com](https://www.modernbluesharmonica.com/) – Adam Gussowin sivusto (yksi genren tunnetuimmista opettajista)
+- [Harmonica Academy](https://harmonicaacademy.com/) – Tony Eyersin sivusto, selkeä tasolta toiselle etenevä opetussuunnitelma
+- [HarpTabs.com](https://www.harptabs.com/) – maailman suurin huuliharpputabulatuurien tietokanta
+- [Wikibooks: Harmonica – Advance techniques](https://en.wikibooks.org/wiki/Harmonica/Advance_techniques) – kehittyneiden huuliharpunsoittotekniikoiden wiki-sivusto
 
-Pohjoismaisen kansanmusiikin jamikappaleita huuliharpulle: [http://jamihuuliharppu.wordpress.com/](http://jamihuuliharppu.wordpress.com/)
+## Huuliharppujen ja varaosien ostoon
 
-Kattava tietopaketti ruotsalaisen kansanmusiikin soitosta blueshuuliharpulla:<br>
-[http://www.folkmunspel.se/](http://www.folkmunspel.se/)
+- [Hohner C-Shop](http://www.hohner-cshop.de/en/home/?cur=0&lang=1)
+- [Brendan Power](http://www.brendan-power.com/harmonicas-twin.php)
 
-Tietoa, vinkkejä ja videoita huuliharpun säätämisestä ylitaivutuksia varten: [http://overblow.com/](http://overblow.com/)
+## Muita linkkejä
 
-David Barrettin Bluesharmonica.com -opetussivusto: [www.bluesharmonica.com/](http://www.bluesharmonica.com/)
-
-Maailman ehkä tunnetuin huuliharppusivusto: [https://www.harmonica.com/](https://www.harmonica.com/)
-
-Liam Wardin huuliharppusivusto: [https://www.learntheharmonica.com/](https://www.learntheharmonica.com/)
-
-Adam Gussowin (yksi genren tunnetuimmista opettajista) sivusto: [https://www.modernbluesharmonica.com/](https://www.modernbluesharmonica.com/)
-
-Tony Eyersin sivusto keskittyy selkeään, tasolta toiselle etenevään opetussuunnitelmaan: [https://harmonicaacademy.com/](https://harmonicaacademy.com/)
-
-Maailman suurin huuliharpputabulatuurien tietokanta: [https://www.harptabs.com/](https://www.harptabs.com/)
-
-Kehittyneiden huuliharpunsoittotekniikoiden wikipedia-sivusto:<br>
-[https://en.wikibooks.org/wiki/Harmonica/Advance_techniques](https://en.wikibooks.org/wiki/Harmonica/Advance_techniques)
-
-**Huuliharppujen ja varaosien ostoon**
-
-Hohner cs-shop: http://www.hohner-cshop.de/en/home/?cur=0&amp;lang=1
-
-Brendan Power: http://www.brendan-power.com/harmonicas-twin.php
-
-**Muita linkkejä:**
-
-Soitto-opas yläsävelhuilujen soittoon (mm. pitkähuilu, sälgflöjt, seljefløyte, pikkvile): www.overtoneflute.fi
-
+- [OvertoneFlute.fi](https://www.overtoneflute.fi) – soitto-opas yläsävelhuilujen soittoon (mm. pitkähuilu, sälgflöjt, seljefløyte, pikkvile)

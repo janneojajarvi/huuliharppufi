@@ -9,8 +9,8 @@
 }
 
 .harmonica-bending-wrapper .harmonica-container.compact {
-  background: #f8f9fa; 
-  padding: 10px; 
+  background: #f8f9fa;
+  padding: 8px; 
   border-radius: 12px;
   max-width: 850px; 
   width: 100%;
@@ -63,6 +63,12 @@
   color: #3498db; 
 }
 
+.harmonica-bending-wrapper .staff-container svg {
+  height: 92px;
+  width: auto;
+  display: block;
+}
+
 .harmonica-bending-wrapper #staffSVG text {
   font-family: "Times New Roman", serif;
   user-select: none;
@@ -71,36 +77,37 @@
 /* Säädetään karttaa niin, että se mahtuu paremmin ja rullautuu siististi */
 .harmonica-bending-wrapper .bending-map {
   display: flex; 
-  justify-content: flex-start; /* Mahdollistaa sivuttaisrullauksen mobiilissa */
-  gap: 3px;
+  justify-content: space-between;
+  gap: 2px;
   background: #2c3e50; 
-  padding: 8px 4px; 
+  padding: 6px 4px;
   border-radius: 8px;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
+  overflow: hidden;
 }
 
-.harmonica-bending-wrapper .harpa-column { 
-  display: flex; 
-  flex-direction: column; 
-  align-items: center; 
-  min-width: 38px;
+.harmonica-bending-wrapper .harpa-column {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex: 1 1 0;
+  min-width: 0;
 }
 
-.harmonica-bending-wrapper .bend-zone { 
-  display: flex; 
-  flex-direction: column; 
-  gap: 2px; 
+.harmonica-bending-wrapper .bend-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
 }
 
 .harmonica-bending-wrapper .bend-zone.upper { 
   justify-content: flex-end; 
-  height: 80px; 
+  height: 62px; 
 }
 
 .harmonica-bending-wrapper .bend-zone.lower { 
   justify-content: flex-start; 
-  height: 110px; 
+  height: 92px; 
 }
 
 .harmonica-bending-wrapper .core-zone { 
@@ -111,8 +118,10 @@
 }
 
 .harmonica-bending-wrapper .note-btn {
-  width: 34px; 
-  height: 32px; 
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  height: 30px; 
   display: flex; 
   flex-direction: column;
   align-items: center; 
@@ -142,14 +151,14 @@
   text-align: center;
 }
 
-.harmonica-bending-wrapper .tab-small { 
-  font-size: 0.5rem; 
+.harmonica-bending-wrapper .tab-small {
+  font-size: 0.58rem; 
   opacity: 0.9; 
 }
 
-.harmonica-bending-wrapper .note-bold { 
-  font-weight: bold; 
-  font-size: 0.85rem; 
+.harmonica-bending-wrapper .note-bold {
+  font-weight: bold;
+  font-size: 0.9rem; 
 }
 
 .harmonica-bending-wrapper select { 

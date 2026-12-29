@@ -20,8 +20,7 @@ Tavallisella duurivireisellä bluesharpulla saadaan puhaltaessa useampaan reikä
 
 Duurivireisiä diatonisia blueshuuliharppuja valmistetaan kaikissa sävellajeissa. Diatonisia 10-reikäisiä huuliharppuja on myös mollivireisinä, sekä muissa erikoisvireissä.
 
-Yhdestä duuriviritteisestä bluesharpusta on mahdollista soittaa ilman taivutustekniikkaa seitsemän erilaista modaalista asteikkoa. Eri astekoiden soittamista kutsutaan yleisesti soittamiseksi eri [asemista](/huuliharppufi/p
-oppimateriaali/soittotekniikka/soittoasemat/).
+Yhdestä duuriviritteisestä bluesharpusta on mahdollista soittaa ilman taivutustekniikkaa seitsemän erilaista modaalista asteikkoa. Eri astekoiden soittamista kutsutaan yleisesti soittamiseksi eri [asemista](/huuliharppufi/oppimateriaali/soittotekniikka/soittoasemat/).
 
 <iframe width="100%" height="80" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/288963574&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe><br>
 <em>C-duurivireinen diatoninen 10-reikäinen bluesharppu</em>
@@ -115,14 +114,14 @@ Ranskalainen valmistaja, joka hylkäsi perinteiset ruuvit. Heidän harpunsa on m
 
 Lähteet:
 
-Brendan Power. [http://brendan-power.com/](http://brendan-power.com/)  Katsottu 13.3.2026
+Brendan Power. [brendan-power.com](http://brendan-power.com/)  Katsottu 13.3.2026
 
-Yonberg. [https://www.yonberg-harmonica.com](https://www.yonberg-harmonica.com) Katsottu 13.3.2026
+Yonberg. [www.yonberg-harmonica.com](https://www.yonberg-harmonica.com) Katsottu 13.3.2026
 
-JDR Trochilus. [https://www.jdrharmonica.com](https://www.jdrharmonica.com) Katsottu 13.3.2026
+JDR Trochilus. [www.jdrharmonica.com](https://www.jdrharmonica.com) Katsottu 13.3.2026
 
-Suzuki Music. [https://suzukimusic-global.com](https://suzukimusic-global.com) Katsottu 13.3.2026
+Suzuki Music. [suzukimusic-global.com](https://suzukimusic-global.com) Katsottu 13.3.2026
 
-Lekholm Instruments. [https://www.lekholminstruments.com/](https://www.lekholminstruments.com/) Katsottu 13.3.2026
+Lekholm Instruments. [www.lekholminstruments.com](https://www.lekholminstruments.com/) Katsottu 13.3.2026
 
 Jouko Kyhälä. 2007. Huuliharpun taipuisat kasvot. Kirjallinen työ: Vaaksan matkalla – diatonisen huuliharpun uudet mahdollisuudet. (Tohtorityö)
