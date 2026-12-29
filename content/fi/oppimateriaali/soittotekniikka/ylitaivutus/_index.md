@@ -40,13 +40,13 @@ Ylitaivutusten sointi eroaa hieman perustaivutuksista, sekä taivuttamattomasta 
 
 <hr class="wp-block-separator has-alpha-channel-opacity" />
 
-### Interaktiivinen bluesharpun taivutuskaavio ylitaivutuksien kera
+### Interaktiivinen taivutustyökalu
 
-[Tästä linkistä saat kaavion isommaksi ](https://codepen.io/Janne-Ojaj-rvi/full/MYjmBmv)
+Harjoittele taivutuksia ja ylitaivutuksia ja tutki bluesharpun koko äänialaa interaktiivisella taivutuskaaviolla. Kaaviosta näet, mistä rei'istä ylitaivutukset löytyvät eri sävellajeissa.
 
-<iframe height="350" style="width: 100%; border: 0;" scrolling="no" title="Huuliharpun taivutuskaavio3" src="https://codepen.io/Janne-Ojaj-rvi/embed/MYjmBmv?default-tab=result&zoom=0.5" loading="lazy" allowtransparency="true">
-  See the Pen <a href="https://codepen.io/Janne-Ojaj-rvi/pen/MYjmBmv">Huuliharpun taivutuskaavio3</a> by Janne Ojajärvi
-</iframe>
+{{< bendingtool_fi >}}
+
+[Tästä linkistä saat työkalun isommaksi omalle sivulleen](/huuliharppufi/bengtoolfi/)
 
 
 © Janne Ojajärvi / www.huuliharppu.fi

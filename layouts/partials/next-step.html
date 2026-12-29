@@ -1,0 +1,27 @@
+{{/* Etenemispolun seuraava askel -linkki askelsivujen loppuun.
+     Järjestys määritellään tiedostossa data/etenemispolku.yaml.
+     Näkyy vain polun sivuilla (tarkka URL-osuma). */}}
+{{- $current := .RelPermalink -}}
+{{- $steps := site.Data.etenemispolku.askeleet -}}
+{{- range $i, $step := $steps -}}
+  {{- if eq $current $step.url -}}
+    {{- if lt (add $i 1) (len $steps) -}}
+      {{- $next := index $steps (add $i 1) -}}
+<nav class="next-step" aria-label="Etenemispolku">
+  <a class="cta-button" href="{{ $next.url }}">Seuraava askel: {{ $next.nimi }} →</a>
+</nav>
+    {{- else -}}
+<nav class="next-step" aria-label="Etenemispolku">
+  <p class="next-step-done">Olet käynyt läpi koko etenemispolun.</p>
+  <a class="cta-button" href="/huuliharppufi/oppimateriaali/soittotekniikka/">Takaisin etenemispolun alkuun</a>
+</nav>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- range site.Data.etenemispolku.lisasivut -}}
+  {{- if eq $current .url -}}
+<nav class="next-step" aria-label="Etenemispolku">
+  <a class="cta-button" href="{{ .seuraava_url }}">Seuraava askel: {{ .seuraava_nimi }} →</a>
+</nav>
+  {{- end -}}
+{{- end -}}

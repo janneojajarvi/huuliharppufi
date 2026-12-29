@@ -8,6 +8,7 @@
     {{ partial "breadcrumbs.html" . }}
     <h1 class="f1 athelas">{{ .Title }}</h1>
     {{ .Content }}
+    {{ partial "next-step.html" . }}
   </article>
 </main>
 {{ end }}

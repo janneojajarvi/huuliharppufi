@@ -375,3 +375,15 @@ button:focus-visible {
   margin: 0 0.35rem;
   color: #b0a696;
 }
+
+/* --- Etenemispolun seuraava askel ------------------------------------ */
+.next-step {
+  margin: 2.2em 0 0.5em;
+  padding-top: 1.4em;
+  border-top: 1px solid var(--card-border);
+}
+
+.next-step .next-step-done {
+  font-weight: 700;
+  margin: 0 0 0.9em;
+}

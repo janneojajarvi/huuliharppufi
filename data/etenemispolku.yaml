@@ -1,0 +1,43 @@
+# Soittotekniikan etenemispolku: askelten järjestys seuraava askel -linkkejä varten.
+# Järjestys on sama kuin content/fi/oppimateriaali/soittotekniikka/_index.md -sivun polussa.
+# Jos polun järjestys muuttuu, päivitä sekä Soittotekniikka-sivu että tämä tiedosto.
+askeleet:
+  # Vaihe 1: Perusteet
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/soittoasento/"
+    nimi: "Soittoasento"
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/hengitys/"
+    nimi: "Hengitys"
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/yksiaaninen-soitto/"
+    nimi: "Yksiääninen soitto"
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/alukkeet-ja-kielitys/"
+    nimi: "Alukkeet ja kielitys"
+  # Vaihe 2: Ilmaisu ja komppaus
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/taivutus/"
+    nimi: "Taivutus"
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/komppaus-ilman-kielikomppia/"
+    nimi: "Komppaus (ilman kielikomppia)"
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/kielikomppaus/"
+    nimi: "Kielikomppaus"
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/pariaanien-soitto/"
+    nimi: "Pariäänisoitto"
+  # Vaihe 3: Edistyneet tekniikat
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/borduunasoitto/"
+    nimi: "Borduunasoitto"
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/korut/"
+    nimi: "Korut"
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/kasitremolo-ja-kasiefektit/"
+    nimi: "Käsitremolo ja käsiefektit"
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/vibratot/"
+    nimi: "Vibratot"
+  - url: "/huuliharppufi/oppimateriaali/soittotekniikka/ylitaivutus/"
+    nimi: "Ylitaivutus"
+  - url: "/huuliharppufi/oppimateriaali/harjoituksia-ja-kappaleita-kromaattiselle-huuliharpulle/"
+    nimi: "Kromaattinen huuliharppu"
+# Polkuun linkitetyt vaihtoehtosivut: seuraava askel jatkaa polkua Yksiääninen soitto -askeleen jälkeen.
+lisasivut:
+  - url: "/huuliharppufi/huuliansatsi/"
+    seuraava_url: "/huuliharppufi/oppimateriaali/soittotekniikka/alukkeet-ja-kielitys/"
+    seuraava_nimi: "Alukkeet ja kielitys"
+  - url: "/huuliharppufi/kieliansatsi/"
+    seuraava_url: "/huuliharppufi/oppimateriaali/soittotekniikka/alukkeet-ja-kielitys/"
+    seuraava_nimi: "Alukkeet ja kielitys"
