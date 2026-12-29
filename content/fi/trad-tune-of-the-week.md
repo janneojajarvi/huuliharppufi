@@ -9,22 +9,85 @@ description: "Tälle sivulle on koottu vuodelta 2020 **Viikon perinnekappale / T
 
 Tälle sivulle on koottu vuodelta 2020 **Viikon perinnekappale / Trad. tune of the week** -sarjan julkaisut, opetusvideot ja nuotit diatoniselle huuliharpulle.
 
-* [Trad. tune of the week 1: Syrjälän Kaapon polska](/huuliharppufi/trad-tune-of-the-week-1-syrjalan-kaapon-polska/)
-* [Trad. tune of the week 2: Vals från Lappträsk](/huuliharppufi/trad-tune-of-the-week-2-vals-fran-lapptrask/)
-* [Trad. tune of the week 3: Polska efter Johan Erik Taklax I](/huuliharppufi/trad-tune-of-the-week-3-polska-efter-johan-erik-taklax-i/)
-* [Trad. tune of the week 4: A set of jouhikko tunes vol. 1](/huuliharppufi/viikon-perinnekappale-setti-jouhikkomelodioita/)
-* [Trad. tune of the week 5: Polska efter Johan Erik Taklax II](/huuliharppufi/trad-tune-of-the-week-5-polska-efter-johan-erik-taklax-ii/)
-* [Trad. tune of the week 6: Polonessa Spoof](/huuliharppufi/trad-tune-of-the-week-6-polonessa-spoof/)
-* [Trad. tune of the week 7: Satiaisaisen polska](/huuliharppufi/trad-tune-of-the-week-7-satiaisen-polska/)
-* [Trad. tune of the week 8: Niittykosken polkka](/huuliharppufi/trad-tune-of-the-week-8-niittykosken-polkka/)
-* [Trad. tune of the week 9: Vanha vinteriska](/huuliharppufi/trad-tune-of-the-week-9-vanha-vinteriska/)
-* [Trad. tune of the week 10: Peli-Jussin syömämarssi](/huuliharppufi/trad-tune-of-the-week-10-peli-jussin-syomamarssi/)
-* [Trad. tune of the week 11: A-duurimarssi / Haudanmaan menuetti](/huuliharppufi/trad-tune-of-the-week-11-a-duurimarssi/)
-* [Trad. tune of the week 12: Isä-Matin polkka](/huuliharppufi/trad-tune-of-the-week-12-isa-matin-polkka/)
-* [Trad. tune of the week 13: Polska från Jeppo](/huuliharppufi/trad-tune-of-the-week-13-polska-fran-jeppo/)
-* [Trad. tune of the week 14: Menuetti Vöyristä](/huuliharppufi/trad-tune-of-the-week-14-menuetti-voyrista/)
-
----
+<div class="card-grid">
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-1-syrjalan-kaapon-polska/">
+    <h3>Trad. tune of the week 1: Syrjälän Kaapon polska</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-2-vals-fran-lapptrask/">
+    <h3>Trad. tune of the week 2: Vals från Lappträsk</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-3-polska-efter-johan-erik-taklax-i/">
+    <h3>Trad. tune of the week 3: Polska efter Johan Erik Taklax I</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/viikon-perinnekappale-setti-jouhikkomelodioita/">
+    <h3>Trad. tune of the week 4: A set of jouhikko tunes vol. 1</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-5-polska-efter-johan-erik-taklax-ii/">
+    <h3>Trad. tune of the week 5: Polska efter Johan Erik Taklax II</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-6-polonessa-spoof/">
+    <h3>Trad. tune of the week 6: Polonessa Spoof</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-7-satiaisen-polska/">
+    <h3>Trad. tune of the week 7: Satiaisaisen polska</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-8-niittykosken-polkka/">
+    <h3>Trad. tune of the week 8: Niittykosken polkka</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-9-vanha-vinteriska/">
+    <h3>Trad. tune of the week 9: Vanha vinteriska</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-10-peli-jussin-syomamarssi/">
+    <h3>Trad. tune of the week 10: Peli-Jussin syömämarssi</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-11-a-duurimarssi/">
+    <h3>Trad. tune of the week 11: A-duurimarssi / Haudanmaan menuetti</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-12-isa-matin-polkka/">
+    <h3>Trad. tune of the week 12: Isä-Matin polkka</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-13-polska-fran-jeppo/">
+    <h3>Trad. tune of the week 13: Polska från Jeppo</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+  <a class="info-card section-card" href="/huuliharppufi/trad-tune-of-the-week-14-menuetti-voyrista/">
+    <h3>Trad. tune of the week 14: Menuetti Vöyristä</h3>
+    <p>Opetusvideo ja nuotit diatoniselle huuliharpulle.</p>
+    <span class="card-arrow">Katso →</span>
+  </a>
+</div>
 
 ### Nuotit ja tabulatuurit
-Löydät kaikkien sarjan kappaleiden nuotit ja huuliharpputabulatuurit [Tradtabs-osiosta](/huuliharppufi/tradtabs/).
+
+<div class="card-grid">
+  <a class="info-card section-card" href="/huuliharppufi/tradtabs/">
+    <h3>Tradtabs</h3>
+    <p>Kaikkien sarjan kappaleiden nuotit ja huuliharpputabulatuurit.</p>
+    <span class="card-arrow">Lue lisää →</span>
+  </a>
+</div>
