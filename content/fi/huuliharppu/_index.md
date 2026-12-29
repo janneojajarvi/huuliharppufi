@@ -79,6 +79,11 @@ Tietoa huuliharpusta soittimena: miten se toimii, millaisia malleja ja viritysj�
     <p>Kun huuliharpun kielet kuluvat loppuun, ne voidaan vaihtaa — ohjeet kielen vaihtamiseen.</p>
     <span class="card-arrow">Lue lisää →</span>
   </a>
+  <a class="info-card section-card" href="/huuliharppufi/huuliharpun-huolto-ja-saato/huuliharpun-puhdistus/">
+    <h3>Huuliharpun puhdistus</h3>
+    <p>Huuliharppu on syytä puhdistaa säännöllisin väliajoin — ohjeet soittimen purkamiseen ja pesemiseen.</p>
+    <span class="card-arrow">Lue lisää →</span>
+  </a>
 </div>
 
 ### Huuliharpun säätö

@@ -7,7 +7,9 @@ url: "/en/contact/"
 description: "Get in touch with harmonica player and instructor Janne Ojajärvi. Inquire about online lessons, workshops, or performances."
 ---
 
-Email: ojajarvijanne (at) gmail dot com
+<div class="contact-card">
+  <p class="contact-row"><span class="contact-label">Email</span><span class="contact-value">ojajarvijanne (at) gmail dot com</span></p>
+</div>
 
 You can also contact me with this form:
 

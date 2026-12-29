@@ -6,19 +6,21 @@ type: "page"
 description: "Ota yhteyttä huuliharppusoittaja ja -opettaja Janne Ojajärveen. Kysy etäopetuksesta, kursseista tai keikoista."
 ---
 
-Janne Ojajärven soittotuntien tilanne 6.7.2026 -&gt; uusille oppilaille tilaa 1.11.2026 alkaen. Muita opettajia/kursseja kannattaa tiedustella kansalaisopistojen ja työväenopistojen sekä Suomen [Huuliharpistit ry](https://www.suomenhuuliharpistit.fi/):n kautta.
+<div class="notice-card">
+<p>Janne Ojajärven soittotuntien tilanne 6.7.2026 -&gt; uusille oppilaille tilaa 1.11.2026 alkaen. Muita opettajia/kursseja kannattaa tiedustella kansalaisopistojen ja työväenopistojen sekä Suomen <a href="https://www.suomenhuuliharpistit.fi/">Huuliharpistit ry</a>:n kautta.</p>
+<p>Lisätietoa Janne Ojajärven soittotunneista <a href="/huuliharppufi/oppitunnit/"><strong>tästä linkistä.</strong></a></p>
+</div>
 
-Lisätietoa Janne Ojajärven soittotunneista [**tästä linkistä.**](/huuliharppufi/oppitunnit/)
+Haluatko oppia huuliharpun perusteet, syventyä improvisaatioon tai hallita vaativat tekniikat, kuten **bendaukset** ja **ylitaivutukset**? Opetan kaiken tasoisia soittajia aloittelijoista edistyneisiin harrastajiin.
 
-<p>Haluatko oppia huuliharpun perusteet, syventyä improvisaatioon tai hallita vaativat tekniikat, kuten <strong>bendaukset</strong> ja <strong>ylitaivutukset</strong>? Opetan kaiken tasoisia soittajia aloittelijoista edistyneisiin harrastajiin.</p>
+Voit varata yksittäisiä tunteja tai pidempiä opetuskokonaisuuksia. Opetus tapahtuu joko etänä videopuhelun välityksellä tai sopimuksen mukaan kasvotusten.
 
-<p>Voit varata yksittäisiä tunteja tai pidempiä opetuskokonaisuuksia. Opetus tapahtuu joko etänä videopuhelun välityksellä tai sopimuksen mukaan kasvotusten.</p>
+<div class="contact-card">
+  <p class="contact-row"><span class="contact-label">Sähköposti</span><span class="contact-value">ojajarvijanne (at) gmail piste com</span></p>
+  <p class="contact-row"><span class="contact-label">Puhelin</span><span class="contact-value">+358 50 3229570</span></p>
+</div>
 
-<p>Sähköposti: ojajarvijanne (at) gmail piste com</p>
-
-<p>Puh. +358 50 3229570</p>
-
-<p>Voit ottaa yhteyttä myös alla olevalla lomakkeella.</p>
+Voit ottaa yhteyttä myös alla olevalla lomakkeella.
 
 <!-- Yhteydenottolomake -->
 {{< contact_form_fi >}}

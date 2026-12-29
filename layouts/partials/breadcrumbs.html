@@ -1,5 +1,6 @@
-{{/* Murupolku alasivuille. Piilotetuilla sivuilla (oma robots-parametri) ei näytetä. */}}
-{{ if and (not .IsHome) (not .Params.robots) }}
+{{/* Murupolku alasivuille. Piilotetuilla sivuilla (oma robots-parametri) ei näytetä,
+     ellei sivu erikseen pyydä murupolkua (breadcrumb: true, esim. Hinnat). */}}
+{{ if and (not .IsHome) (or (not .Params.robots) .Params.breadcrumb) }}
 <nav class="breadcrumbs" aria-label="{{ if eq .Lang "fi" }}Murupolku{{ else }}Breadcrumb{{ end }}">
   <a href="{{ .Site.Home.RelPermalink }}">{{ if eq .Lang "fi" }}Etusivu{{ else }}Home{{ end }}</a>
   {{ range .Ancestors.Reverse }}
