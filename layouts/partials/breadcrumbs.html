@@ -1,7 +1,7 @@
 {{/* Murupolku alasivuille. Piilotetuilla sivuilla (oma robots-parametri) ei näytetä. */}}
 {{ if and (not .IsHome) (not .Params.robots) }}
 <nav class="breadcrumbs" aria-label="{{ if eq .Lang "fi" }}Murupolku{{ else }}Breadcrumb{{ end }}">
-  <a href="{{ "/" | relLangURL }}">{{ if eq .Lang "fi" }}Etusivu{{ else }}Home{{ end }}</a>
+  <a href="{{ .Site.Home.RelPermalink }}">{{ if eq .Lang "fi" }}Etusivu{{ else }}Home{{ end }}</a>
   {{ range .Ancestors.Reverse }}
     {{ if not .IsHome }}
       <span class="sep" aria-hidden="true">›</span>
