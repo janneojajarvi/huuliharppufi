@@ -23,7 +23,11 @@
       <link rel="stylesheet" href="/ananke/css/main.min.css">
     {{ end }}
 
-    <link rel="stylesheet" href="{{ "css/typography.css" | relURL }}">
+    {{/* Versionumero build-ajasta: GitHub Pages tarjoilee CSS:n
+         Cache-Control: max-age=600 -otsakkeella, joten ilman
+         versionumeroa selain voi käyttää vanhaa CSS:ää jopa
+         10 minuuttia julkaisun jälkeen. */}}
+    <link rel="stylesheet" href="{{ "css/typography.css" | relURL }}?v={{ now.Unix }}">
     {{ block "custom-head" . }}{{ end }}
   </head>
 
