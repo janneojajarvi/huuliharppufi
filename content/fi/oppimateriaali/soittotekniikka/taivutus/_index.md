@@ -56,12 +56,11 @@ Omassa opetuksessani käytän apuna seuraavanlaisia mielikuvaharjoitteita:
 
 ### Bluesharpun interaktiivinen taivutuskaavio
 
-[Tästä linkistä saat kaavion isommaksi](https://codepen.io/Janne-Ojaj-rvi/full/qEamyaM)
+Harjoittele perustaivutuksia ja tutki, mistä rei'istä taivutusäänet löytyvät eri sävellajeissa interaktiivisella taivutuskaaviolla.
 
+{{< bendingtool2_fi >}}
 
-<iframe height="350" style="width: 100%; border: 0;" scrolling="no" title="Huuliharpun taivutuskaavio3" src="https://codepen.io/Janne-Ojaj-rvi/embed/MYjmBmv?default-tab=result&zoom=0.5" loading="lazy" allowtransparency="true">
-  See the Pen <a href="https://codepen.io/Janne-Ojaj-rvi/pen/MYjmBmv">Huuliharpun taivutuskaavio3</a> by Janne Ojajärvi
-</iframe>
+[Tästä linkistä saat työkalun isommaksi omalle sivulleen](/huuliharppufi/bendingtool2/)
 
 
 © Janne Ojajärvi / www.huuliharppu.fi

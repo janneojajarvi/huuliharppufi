@@ -70,25 +70,26 @@
 
 .harmonica-simple-wrapper .bending-map {
   display: flex;
-  justify-content: flex-start;
-  gap: 3px;
+  justify-content: space-between;
+  gap: 2px;
   background: #2c3e50;
   padding: 10px 4px;
   border-radius: 8px;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
+  overflow: hidden;
 }
 
 .harmonica-simple-wrapper .harpa-column {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  min-width: 38px;
+  align-items: stretch;
+  flex: 1 1 0;
+  min-width: 0;
 }
 
 .harmonica-simple-wrapper .bend-zone {
   display: flex;
   flex-direction: column;
+  align-items: stretch;
   gap: 2px;
 }
 
@@ -103,7 +104,9 @@
 }
 
 .harmonica-simple-wrapper .note-btn {
-  width: 34px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
   height: 32px;
   display: flex;
   flex-direction: column;
