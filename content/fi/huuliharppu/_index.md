@@ -6,6 +6,8 @@ description: "Tietoa huuliharpusta: rakenne ja toiminta, huuliharppumallit, viri
 
 Tietoa huuliharpusta soittimena: miten se toimii, millaisia malleja ja viritysjärjestelmiä on olemassa, miten soitin valitaan ja miten sitä huolletaan ja säädetään.
 
+### Perustietoa huuliharpusta
+
 <div class="card-grid">
   <a class="info-card section-card" href="/huuliharppufi/huuliharpun-rakenne-ja-toiminta/">
     <h3>Huuliharpun rakenne ja toiminta</h3>
