@@ -133,6 +133,14 @@ button:focus-visible {
 }
 
 /* --- Etusivun artikkelinostot --------------------------------------- */
+.post-list-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.55rem, 4.5vw, 2.1rem);
+  line-height: 1.15;
+  color: var(--ink);
+  margin: 0 0 1rem;
+}
+
 .post-card {
   border: 1px solid var(--card-border);
   border-top: 3px solid var(--accent);
@@ -141,22 +149,69 @@ button:focus-visible {
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
   padding: 1.25rem 1.25rem 1rem;
   margin-bottom: 1.5rem;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.post-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+}
+
+/* Videoesikatselu pikkukuvana: sama 16:9-korkeus kaikissa korteissa */
+.post-card a.post-thumb {
+  display: block;
+  position: relative;
+  margin: -1.25rem -1.25rem 1rem;
+  border-radius: 5px 5px 0 0;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.post-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  max-height: 300px;
+  object-fit: cover;
+}
+
+.post-thumb-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 50%;
+  background: rgba(17, 17, 17, 0.72);
+  color: #fff;
+  font-size: 1.25rem;
+  line-height: 3.4rem;
+  text-align: center;
+  padding-left: 0.2rem;
+  transition: background 0.15s ease;
+}
+
+.post-card a.post-thumb:hover .post-thumb-play,
+.post-card a.post-thumb:focus .post-thumb-play {
+  background: var(--accent);
 }
 
 .post-title {
   font-family: var(--font-heading);
-  font-size: clamp(1.45rem, 4vw, 1.8rem);
+  font-size: clamp(1.3rem, 3.5vw, 1.55rem);
   line-height: 1.2;
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.5rem;
 }
 
-.site-copy .post-title a {
+.post-card .post-title a {
   color: var(--ink);
   text-decoration: none;
 }
 
-.site-copy .post-title a:hover,
-.site-copy .post-title a:focus {
+.post-card .post-title a:hover,
+.post-card .post-title a:focus {
   color: var(--accent-dark);
   text-decoration: underline;
   text-decoration-color: var(--accent);
@@ -165,19 +220,26 @@ button:focus-visible {
 
 .post-date {
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-  margin-bottom: 0.9rem;
+  margin-bottom: 0.35rem;
 }
 
-.post-summary p:last-child {
-  margin-bottom: 0;
+.post-summary {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--body-text);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
-.site-copy a.read-more {
+.post-card a.read-more {
   display: inline-block;
-  margin-top: 0.9rem;
+  margin-top: 0.8rem;
   font-weight: 700;
   font-size: 1rem;
   color: var(--accent-dark);
@@ -187,8 +249,8 @@ button:focus-visible {
   border-radius: 6px;
 }
 
-.site-copy a.read-more:hover,
-.site-copy a.read-more:focus {
+.post-card a.read-more:hover,
+.post-card a.read-more:focus {
   color: var(--ink);
   background: #fdf0e2;
   text-decoration: underline;
@@ -201,6 +263,69 @@ button:focus-visible {
   font-size: 1rem;
   line-height: 1.6;
   color: #444;
+}
+
+/* Työpöydällä sivupalkki seuraa artikkelivirtaa (sticky),
+   mobiilissa se pinoutuu sisällön alle kuten ennenkin. */
+@media screen and (min-width: 60em) {
+  .home-sidebar {
+    align-self: flex-start;
+  }
+
+  .sidebar-sticky {
+    position: sticky;
+    top: 1.5rem;
+  }
+}
+
+.sidebar-box {
+  border: 1px solid var(--card-border);
+  border-top: 3px solid var(--accent);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  padding: 1rem 1.1rem 0.7rem;
+}
+
+.sidebar-box-heading {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 0.6rem;
+}
+
+.sidebar-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar-links li {
+  margin: 0;
+  border-top: 1px solid var(--card-border);
+}
+
+.sidebar-links li:first-child {
+  border-top: none;
+}
+
+.sidebar-links a {
+  display: block;
+  padding: 0.55rem 0.2rem;
+  color: var(--accent-dark);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.sidebar-links a:hover,
+.sidebar-links a:focus {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.15em;
 }
 
 /* --- Kuukauden video ------------------------------------------------- */
