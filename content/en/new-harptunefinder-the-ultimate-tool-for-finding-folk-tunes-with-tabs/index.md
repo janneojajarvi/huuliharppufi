@@ -24,7 +24,7 @@ Työkalu on vielä testivaiheessa, joten siitä voi löytyä vielä puutteita.
 
 - **Soita ja tallenna:** Kuuntele kappale selaimessa, säädä tempoa ja tallenna suosikkisi sydän-napilla myöhempää harjoittelua varten.
 
-_Kokeile työkalua_ _**[tästä linkistä](/harpputunefinder/)**_ _ja löydä uusi suosikkikappaleesi!_
+_Kokeile työkalua_ _**[tästä linkistä](/huuliharppufi/harpputunefinder/)**_ _ja löydä uusi suosikkikappaleesi!_
 
 ![HarpTuneFinder](https://huuliharppusivu.wordpress.com/wp-content/uploads/2026/04/esitkuva1fin-1.jpeg?w=560)
 
@@ -36,4 +36,4 @@ Screenshot
 
 * * *
 
-This article in English **[here](/posts/new-tool-for-finding-harp-tunes/).**
+This article in English **[here](/huuliharppufi/posts/new-tool-for-finding-harp-tunes/).**

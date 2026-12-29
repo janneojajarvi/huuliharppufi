@@ -20,7 +20,7 @@ Työkalu on vielä testivaiheessa, joten siitä voi löytyä vielä puutteita.
 * **"No-Bends" -suodatin:** Voit etsiä vain kappaleita, joissa ei tarvita taivutustekniikkaa – täydellistä aloitteleville soittajille tai kielikomppausta käyttäville!
 * **Soita ja tallenna:** Kuuntele kappale selaimessa, säädä tempoa ja tallenna suosikkisi sydän-napilla myöhempää harjoittelua varten.
 
-*Kokeile työkalua [tästä linkistä](https/huuliharppufi/harpputunefinder/) ja löydä uusi suosikkikappaleesi!*
+*Kokeile työkalua [tästä linkistä](/huuliharppufi/harpputunefinder/) ja löydä uusi suosikkikappaleesi!*
 
 
 [<img src="/huuliharppufi/wp-content/uploads/2026/04/esitkuva1fin-1.jpeg" alt="HarpTuneFinder" class="wp-image-4301" />](/huuliharppufi/wp-content/uploads/2026/04/esitkuva1fin-1.jpeg)<figcaption class="wp-element-caption">Screenshot</figcaption>

@@ -24,7 +24,7 @@ With this application, you can search thousands of tunes directly from **TheSess
 
 - **Play & Save:** Listen to the tune in your browser, adjust the tempo, and save your favorites with the heart icon for future practice.
 
-_Try out the tool from [**this link**](/harptunefinder/) and discover your next favorite tune!_
+_Try out the tool from [**this link**](/huuliharppufi/en/harptunefinder/) and discover your next favorite tune!_
 
 ![Find, convert, and play! Introducing the ultimate tool for harmonica players. Search thousands of folk tunes, generate automatic tabs, and filter songs based on your playing technique.](https://huuliharppusivu.wordpress.com/wp-content/uploads/2026/04/screenshot_20260407_193019_chrome8884504396162424982.jpg?w=192)
 
