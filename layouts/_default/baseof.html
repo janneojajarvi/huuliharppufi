@@ -9,6 +9,9 @@
     
     {{ if .Params.robots }}
       <meta name="robots" content="{{ .Params.robots }}" />
+    {{ else }}
+      {{/* Väliaikainen hakukoneesto koko sivustolle Jannen pyynnöstä 29.12.2026 — poista tämä else-haara 1.1.2027. Sivut, joilla on oma robots-parametri (esim. piilotetut salasanasivut), säilyttävät oman merkintänsä eikä niille tule kaksoismerkintää. */}}
+      <meta name="robots" content="noindex, nofollow" />
     {{ end }}
 
     <!-- Tachyons CSS & Ananke CSS -->
