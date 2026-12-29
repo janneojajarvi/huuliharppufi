@@ -12,14 +12,38 @@ description: "Suositellut huuliharppumallit aloittelijalle Vaikka oikean harpun 
 
 <p>Tässä ovat parhaat valinnat ensimmäiseksi soittimeksi:</p>
 
-<ul>
-    <li><strong><a href="https://www.dlxmusic.fi/hakutulokset?q=hohner%20special%2020&category=2123b3b9896c4790220d08db1a61a3a0">Hohner Special 20</a>:</strong> Monen opettajan ykkössuositus. Siinä on muovinen kampa, joka on hellä huulille, ja se on erittäin ilmatiivis, mikä helpottaa taivutusten (bending) opettelua.</li>
-    <li><strong><a href="https://www.dlxmusic.fi/hakutulokset?q=lee%20oskar%20major%20diatonic&category=2123b3b9896c4790220d08db1a61a3a0">Lee Oskar Major Diatonic</a>:</strong> Erittäin kestävä ja suosittu perusharppu. Lee Oskarin etuna on erinomainen varaosien saatavuus; jos yksi kieli rikkoutuu, voit ostaa uudet kielilaatat koko harpun sijaan.</li>
-    <li><strong><a href="https://www.thomann.de/fi/search.html?manufacturer%5B%5D=C.A.%20Seydel%20S%C3%B6hne&price-first=0&price-last=81&sw=C.A.%20Seydel%20S%C3%B6hne%20Harmonica%20session%20steel&sp=solr_improved_sh&category%5B%5D=BLMHDH&cme=true&filter=true">Seydel Session Steel</a>:</strong> Tämän harpun erikoisuus on ruostumattomasta teräksestä valmistetut kielet. Ne kestävät huomattavasti pidempään kuin perinteiset messinkikielet, mikä on suuri etu aloittelijalle, joka saattaa puhaltaa aluksi liian kovaa.</li>
-    <li><strong><a href="https://www.thomann.de/fi/search.html?manufacturer%5B%5D=Hohner&sw=hohner%20rocket&sp=solr_improved_sh&category%5B%5D=BLMHDH&cme=true&filter=true">Hohner Rocket</a>:</strong> Moderni versio Special 20:stä. Se on muotoiltu ergonomisemmaksi ja sen sivuaukkojen ansiosta ääni on kovempi ja kirkkaampi.</li>
-    <li><strong><a href="https://www.soitinlaine.fi/search/?q=suzuki+bluesmaster">Suzuki Bluesmaster</a>:</strong> Edullisempi mutta laadukas vaihtoehto, jossa on ruostumattomasta teräksestä valmistetut kuoret ja erittäin sileä suupinta.</li>
-    <li><strong><a href="https://www.thomann.de/fi/search.html?manufacturer%5B%5D=Hohner&sw=hohner%20marine%20band%20deluxe&sp=solr_improved_sh&category%5B%5D=BLMHDH&cme=true&filter=true">Hohner Marine Band Deluxe</a>:</strong> Jos haluat ehdottomasti perinteisen puukamman ja klassisen soundin, valitse <em>Deluxe</em>-malli. Se on kiinnitetty ruuveilla (toisin kuin perinteinen Marine Band Classic), joten se on helppo avata puhdistusta varten.</li>
-</ul>
+<div class="card-grid">
+  <div class="info-card">
+    <span class="card-badge">Opettajien suositus</span>
+    <h4><a href="https://www.dlxmusic.fi/hakutulokset?q=hohner%20special%2020&category=2123b3b9896c4790220d08db1a61a3a0">Hohner Special 20</a></h4>
+    <p>Monen opettajan ykkössuositus. Siinä on muovinen kampa, joka on hellä huulille, ja se on erittäin ilmatiivis, mikä helpottaa taivutusten (bending) opettelua.</p>
+  </div>
+  <div class="info-card">
+    <span class="card-badge">Kestävä perusharppu</span>
+    <h4><a href="https://www.dlxmusic.fi/hakutulokset?q=lee%20oskar%20major%20diatonic&category=2123b3b9896c4790220d08db1a61a3a0">Lee Oskar Major Diatonic</a></h4>
+    <p>Erittäin kestävä ja suosittu perusharppu. Lee Oskarin etuna on erinomainen varaosien saatavuus; jos yksi kieli rikkoutuu, voit ostaa uudet kielilaatat koko harpun sijaan.</p>
+  </div>
+  <div class="info-card">
+    <span class="card-badge">Teräskielet</span>
+    <h4><a href="https://www.thomann.de/fi/search.html?manufacturer%5B%5D=C.A.%20Seydel%20S%C3%B6hne&price-first=0&price-last=81&sw=C.A.%20Seydel%20S%C3%B6hne%20Harmonica%20session%20steel&sp=solr_improved_sh&category%5B%5D=BLMHDH&cme=true&filter=true">Seydel Session Steel</a></h4>
+    <p>Tämän harpun erikoisuus on ruostumattomasta teräksestä valmistetut kielet. Ne kestävät huomattavasti pidempään kuin perinteiset messinkikielet, mikä on suuri etu aloittelijalle, joka saattaa puhaltaa aluksi liian kovaa.</p>
+  </div>
+  <div class="info-card">
+    <span class="card-badge">Ergonominen</span>
+    <h4><a href="https://www.thomann.de/fi/search.html?manufacturer%5B%5D=Hohner&sw=hohner%20rocket&sp=solr_improved_sh&category%5B%5D=BLMHDH&cme=true&filter=true">Hohner Rocket</a></h4>
+    <p>Moderni versio Special 20:stä. Se on muotoiltu ergonomisemmaksi ja sen sivuaukkojen ansiosta ääni on kovempi ja kirkkaampi.</p>
+  </div>
+  <div class="info-card">
+    <span class="card-badge">Edullisempi vaihtoehto</span>
+    <h4><a href="https://www.soitinlaine.fi/search/?q=suzuki+bluesmaster">Suzuki Bluesmaster</a></h4>
+    <p>Edullisempi mutta laadukas vaihtoehto, jossa on ruostumattomasta teräksestä valmistetut kuoret ja erittäin sileä suupinta.</p>
+  </div>
+  <div class="info-card">
+    <span class="card-badge">Perinteinen puukampa</span>
+    <h4><a href="https://www.thomann.de/fi/search.html?manufacturer%5B%5D=Hohner&sw=hohner%20marine%20band%20deluxe&sp=solr_improved_sh&category%5B%5D=BLMHDH&cme=true&filter=true">Hohner Marine Band Deluxe</a></h4>
+    <p>Jos haluat ehdottomasti perinteisen puukamman ja klassisen soundin, valitse <em>Deluxe</em>-malli. Se on kiinnitetty ruuveilla (toisin kuin perinteinen Marine Band Classic), joten se on helppo avata puhdistusta varten.</p>
+  </div>
+</div>
 
 <p><em>(Linkit päivitetty 13.3.2026)</em></p>
 

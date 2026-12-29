@@ -28,14 +28,38 @@ description: "Even though choosing the right harmonica is largely a matter of pe
 
 <p>The following models are excellent choices for starting your hobby:</p>
 
-<ul>
-    <li><strong>Hohner Special 20:</strong> Extremely airtight and comfortable on the lips. Many teachers' #1 recommendation.</li>
-    <li><strong>Lee Oskar Major Diatonic:</strong> Very durable and easy to maintain with readily available replacement parts.</li>
-    <li><strong>Seydel Session Steel:</strong> Features stainless steel reeds that last much longer than traditional brass reeds.</li>
-    <li><strong>Hohner Rocket:</strong> An ergonomic, louder version of the Special 20.</li>
-    <li><strong>Suzuki Bluesmaster:</strong> A sleek and affordable high-quality option.</li>
-    <li><strong>Suzuki Manji:</strong> A professional-grade harp with a composite comb that mimics the sound of wood.</li>
-</ul>
+<div class="card-grid">
+  <div class="info-card">
+    <span class="card-badge">Teachers' favourite</span>
+    <h4>Hohner Special 20</h4>
+    <p>Extremely airtight and comfortable on the lips. Many teachers' #1 recommendation.</p>
+  </div>
+  <div class="info-card">
+    <span class="card-badge">Durable basic harp</span>
+    <h4>Lee Oskar Major Diatonic</h4>
+    <p>Very durable and easy to maintain with readily available replacement parts.</p>
+  </div>
+  <div class="info-card">
+    <span class="card-badge">Stainless steel reeds</span>
+    <h4>Seydel Session Steel</h4>
+    <p>Features stainless steel reeds that last much longer than traditional brass reeds.</p>
+  </div>
+  <div class="info-card">
+    <span class="card-badge">Ergonomic</span>
+    <h4>Hohner Rocket</h4>
+    <p>An ergonomic, louder version of the Special 20.</p>
+  </div>
+  <div class="info-card">
+    <span class="card-badge">Affordable option</span>
+    <h4>Suzuki Bluesmaster</h4>
+    <p>A sleek and affordable high-quality option.</p>
+  </div>
+  <div class="info-card">
+    <span class="card-badge">Professional grade</span>
+    <h4>Suzuki Manji</h4>
+    <p>A professional-grade harp with a composite comb that mimics the sound of wood.</p>
+  </div>
+</div>
 
 <h3>Choosing the Right Key</h3>
 

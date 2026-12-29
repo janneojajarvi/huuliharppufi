@@ -6,9 +6,9 @@ type: "page"
 description: "Tutustu huuliharpisti, muusikko ja opettaja Janne Ojajärveen ja hänen musiikilliseen taustaansa."
 ---
 
-Huuliharpisti, laulaja, yläsävelhuilisti. Janne Ojajärvi on muusikko, ääniteknikko, musiikkipedagogi ja kulttuurin sekatyöläinen. Esiintyessään Janne Ojajärvi sukeltaa pelimannimusiikin kautta yläsävelien ja muinaisien mielenmaisemien maailmaan. Mukanaan hänellä on teollistumisen ajan luomus – huuliharppu. Turpahöylän teollistuneen soinnin vastapainoksi Jannen konserteissa kuullaan myös pitkähuilua ja kurkkulaulua, joiden sointi myötäilee luonnonsävelasteikkoa.
+<figure class="page-lead-image"><img src="/huuliharppufi/wp-content/uploads/2019/04/janneharppukuva.jpg" alt="Janne Ojajärvi soittaa huuliharppua esiintymislavalla" width="455" height="265"></figure>
 
-<img class="wp-image-729 alignright" src="/huuliharppufi/wp-content/uploads/2019/04/janneharppukuva.jpg" alt="janneharppukuva" width="314" height="183">
+Huuliharpisti, laulaja, yläsävelhuilisti. Janne Ojajärvi on muusikko, ääniteknikko, musiikkipedagogi ja kulttuurin sekatyöläinen. Esiintyessään Janne Ojajärvi sukeltaa pelimannimusiikin kautta yläsävelien ja muinaisien mielenmaisemien maailmaan. Mukanaan hänellä on teollistumisen ajan luomus – huuliharppu. Turpahöylän teollistuneen soinnin vastapainoksi Jannen konserteissa kuullaan myös pitkähuilua ja kurkkulaulua, joiden sointi myötäilee luonnonsävelasteikkoa.
 
 Janne Ojajärvi jättää persoonallisen jälkensä huuliharpun ja pitkähuilun perinteeseen yhdistelemällä niiden soittoon modernia beatboxia ja rouheaa kurkkulaulua, sekä suomalaiseen kansanperinteeseen pohjautuvaa tarinankerrontaa ja loitsintaa.
 
