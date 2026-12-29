@@ -266,15 +266,15 @@ button:focus-visible {
 }
 
 /* Työpöydällä sivupalkki seuraa artikkelivirtaa (sticky),
-   mobiilissa se pinoutuu sisällön alle kuten ennenkin. */
+   mobiilissa se pinoutuu sisällön alle kuten ennenkin.
+   Sticky on itse aside-elementillä: jos se olisi sisemmällä
+   elementillä ja aside align-self: flex-start -asetuksella
+   sisällön korkuinen, stickyllä ei olisi tilaa liikkua. */
 @media screen and (min-width: 60em) {
   .home-sidebar {
-    align-self: flex-start;
-  }
-
-  .sidebar-sticky {
     position: sticky;
     top: 1.5rem;
+    align-self: flex-start;
   }
 }
 
