@@ -15,6 +15,18 @@ defaultContentLanguageInSubdir = false
     weight = 2
     contentDir = "content/en"
 
+# Hakemisto staattista hakua varten, generoidaan molemmille kielille
+# erikseen (search-index.json ja en/search-index.json).
+[outputFormats]
+  [outputFormats.SearchIndex]
+    mediaType = "application/json"
+    baseName = "search-index"
+    isPlainText = true
+    notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "SearchIndex"]
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]

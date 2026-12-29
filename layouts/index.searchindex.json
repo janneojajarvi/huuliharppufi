@@ -1,0 +1,46 @@
+{{- /* Hakemisto staattista hakua varten, vain tämän kielen sivut.
+       Pois suljetaan:
+       - piilotetut salasanasivut (robots sisältää noarchive; pelkkä
+         noindex ei sulje pois, esim. Hinnat löytyy haulla)
+       - taksonomiasivut (categories/tags)
+       - sivut, joille ei johda linkkiä sivuston sisältä
+         (data/search_exclude.yaml, linkkiverkkoanalyysi 29.12.2026)
+       Luonnokset Hugo jättää pois tuotantobuildissa muutenkin. */ -}}
+{{- $exclude := .Site.Data.search_exclude | default slice -}}
+{{- $pages := slice -}}
+{{- range .Site.Pages -}}
+  {{- if and (in (slice "page" "section" "home") .Kind) .Title
+        (not (in $exclude .RelPermalink))
+        (not (strings.Contains (.Params.robots | default "") "noarchive")) -}}
+    {{- $desc := .Description | default (.Summary | plainify) -}}
+    {{- $desc = $desc | plainify | htmlUnescape | truncate 220 -}}
+    {{- $headings := slice -}}
+    {{- range findRE "<h[23][^>]*>(.*?)</h[23]>" .Content -}}
+      {{- $headings = $headings | append (. | plainify | htmlUnescape) -}}
+    {{- end -}}
+    {{- $section := .Section -}}
+    {{- if eq .Kind "home" -}}
+      {{- $section = cond (eq .Lang "fi") "Etusivu" "Home" -}}
+    {{- else if eq .Section "posts" -}}
+      {{- $section = cond (eq .Lang "fi") "Artikkelit" "Articles" -}}
+    {{- else if .Parent -}}
+      {{- if and (ne .Parent.Kind "home") .Parent.Title -}}
+        {{- $section = .Parent.Title -}}
+      {{- end -}}
+    {{- end -}}
+    {{- /* Sivutekstin alku hakua varten; puhelinnumeron näköiset
+           numerosarjat poistetaan, jotta numero pysyy vain
+           kontakti-sivulla itsellään. */ -}}
+    {{- $text := .Plain | htmlUnescape
+        | replaceRE "(\\+358|0)[0-9][0-9 \\-]{5,}[0-9]" ""
+        | truncate 1200 -}}
+    {{- $pages = $pages | append (dict
+        "title" .Title
+        "url" .RelPermalink
+        "description" $desc
+        "section" $section
+        "headings" ($headings | uniq)
+        "text" $text) -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages | jsonify -}}

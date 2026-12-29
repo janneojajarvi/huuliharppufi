@@ -13,6 +13,19 @@
     <a href="/huuliharppufi/en/" style="color: {{ if eq .Site.Language.Lang "en" }}#ed8936{{ else }}white{{ end }}; text-decoration: underline;">English 🇬🇧</a>
   </div>
 
+  <div class="site-search" data-search
+       data-index-url="{{ "search-index.json" | relLangURL }}"
+       data-lang="{{ .Site.Language.Lang }}">
+    <label class="site-search-label" for="site-search-input">
+      {{ if eq .Site.Language.Lang "fi" }}Haku{{ else }}Search{{ end }}
+    </label>
+    <input id="site-search-input" class="site-search-input" type="search"
+           autocomplete="off" spellcheck="false"
+           placeholder="{{ if eq .Site.Language.Lang "fi" }}Hae sivustolta…{{ else }}Search the site…{{ end }}"
+           aria-expanded="false" aria-controls="site-search-results">
+    <div id="site-search-results" class="site-search-results" hidden></div>
+  </div>
+
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="{{ if eq .Site.Language.Lang "fi" }}Valikko{{ else }}Menu{{ end }}">
     <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
   </button>

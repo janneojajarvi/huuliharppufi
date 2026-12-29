@@ -43,5 +43,6 @@
     {{ block "footer" . }}
       {{ partial "site-footer.html" . }}
     {{ end }}
+    <script src="{{ "js/search.js" | relURL }}?v={{ now.Unix }}" defer></script>
   </body>
 </html>
