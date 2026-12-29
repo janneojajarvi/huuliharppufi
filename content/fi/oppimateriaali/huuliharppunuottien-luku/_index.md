@@ -48,7 +48,7 @@ Tässä muutamia erilaisia esimerkkejä tabulatuurimerkintätavoista:
 <div class="notation-examples">
 <p class="notation-examples-title">Esimerkiksi:</p>
 <div class="notation-row"><span class="notation-symbol"><img src="/huuliharppufi/wp-content/uploads/2015/10/puhallusnuoli_aukko4.jpg" alt="reiän 4 puhallusnuoli" /></span><span>reiän 4 puhallus</span></div>
-<div class="notation-row"><span class="notation-symbol"><img src="/huuliharppufi/wp-content/uploads/2015/10/puhallusnuoli_aukko4.jpg" alt="imutaivutusnuoli" /></span><span>1 sävelaskeleen imutaivutus reiästä 3</span></div>
+<div class="notation-row"><span class="notation-symbol"><img src="/huuliharppufi/wp-content/uploads/2015/10/taivutusnuoli3imu.jpg" alt="1 sävelaskeleen imutaivutus reiästä 3" /></span><span>1 sävelaskeleen imutaivutus reiästä 3</span></div>
 </div>
 </div>
 
