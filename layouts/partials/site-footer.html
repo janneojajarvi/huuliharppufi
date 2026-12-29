@@ -1,7 +1,85 @@
-<footer class="bg-black bottom-0 w-100 pa3" role="contentinfo">
-  <div class="flex justify-between">
-    <a class="f4 fw4 hover-white no-underline white-70 dn dib-ns pv2 ph3" href="{{ .Site.BaseURL }}" >
-      &copy; {{ now.Format "2006" }} {{ .Site.Title }}
-    </a>
+<footer class="site-footer" role="contentinfo">
+  <div class="site-footer-inner">
+    <div class="site-footer-col">
+      <p class="site-footer-heading">Huuliharppu.fi</p>
+      {{ if eq .Site.Language.Lang "fi" }}
+        <p>Suomalainen huuliharppusivusto: oppimateriaalia, opetusvideoita ja soitonopetusta.</p>
+        <p>
+          Janne Ojajärvi<br>
+          Sähköposti: ojajarvijanne (at) gmail piste com<br>
+          Puh. +358 50 3229570
+        </p>
+      {{ else }}
+        <p>Harmonica learning material, tutorial videos and lessons by Janne Ojajärvi.</p>
+        <p>
+          Janne Ojajärvi<br>
+          Email: ojajarvijanne (at) gmail dot com
+        </p>
+      {{ end }}
+    </div>
+
+    <nav class="site-footer-col" aria-label="{{ if eq .Site.Language.Lang "fi" }}Alatunnistevalikko{{ else }}Footer menu{{ end }}">
+      <p class="site-footer-heading">{{ if eq .Site.Language.Lang "fi" }}Sivusto{{ else }}Site{{ end }}</p>
+      <ul class="site-footer-links">
+        {{ if eq .Site.Language.Lang "fi" }}
+          <li><a href="/huuliharppufi/huuliharpun-soiton-alkeet/">Aloita tästä</a></li>
+          <li><a href="/huuliharppufi/oppimateriaali/">Oppimateriaali</a></li>
+          <li><a href="/huuliharppufi/kappaleet-harjoitukset/">Kappaleet &amp; harjoitukset</a></li>
+          <li><a href="/huuliharppufi/oppitunnit/">Oppitunnit</a></li>
+          <li><a href="/huuliharppufi/linkit/">Linkit</a></li>
+          <li><a href="/huuliharppufi/kontakti/">Kontakti</a></li>
+          <li><a href="/huuliharppufi/tekijasta/">Tekijästä</a></li>
+        {{ else }}
+          <li><a href="/huuliharppufi/en/tips-for-buying-your-first-harmonica/">Start here</a></li>
+          <li><a href="/huuliharppufi/en/harmonica-lessons-by-janne-ojajarvi/">Lessons</a></li>
+          <li><a href="/huuliharppufi/en/exercises-and-tunes-for-diatonic-harmonica/">Exercises and tunes</a></li>
+          <li><a href="/huuliharppufi/en/links/">Links</a></li>
+          <li><a href="/huuliharppufi/en/contact/">Contact</a></li>
+          <li><a href="/huuliharppufi/en/about-janne-ojajarvi/">About</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+
+    <div class="site-footer-col">
+      <p class="site-footer-heading">{{ if eq .Site.Language.Lang "fi" }}Seuraa{{ else }}Follow{{ end }}</p>
+      <ul class="site-footer-links">
+        <li><a href="https://www.youtube.com/channel/UCE6n1IQmTENcI9eXnf7FIKQ" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.facebook.com/huuliharppukoulujanneojajarvi" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/janneojajarvi/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://huuliharppukoulu.tumblr.com/" target="_blank" rel="noopener">Tumblr</a></li>
+        <li><a href="https://twitter.com/janneojajarvi" target="_blank" rel="noopener">X (Twitter)</a></li>
+      </ul>
+      <a class="site-footer-lilith" href="https://lilith.fi" target="_blank" rel="noopener">
+        <img src="/huuliharppufi/wp-content/uploads/2020/08/lilithlogo2.jpg" alt="Osuuskunta Lilith" loading="lazy">
+        <span>Osuuskunta Lilith</span>
+      </a>
+    </div>
+  </div>
+  <div class="site-footer-bottom">
+    &copy; {{ now.Format "2006" }} Huuliharppu.fi – Janne Ojajärvi
   </div>
 </footer>
+
+<style>
+  .site-footer { background: #111; color: #d8d8d8; margin-top: 2rem; }
+  .site-footer-inner {
+    max-width: 64rem; margin: 0 auto; padding: 2.5rem 1rem 1.5rem;
+    display: flex; flex-wrap: wrap; gap: 2rem;
+  }
+  .site-footer-col { flex: 1 1 220px; min-width: 200px; font-size: 0.95rem; line-height: 1.6; }
+  .site-footer-heading {
+    color: #fff; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.05em; font-size: 0.85rem; margin: 0 0 0.75rem;
+  }
+  .site-footer-col p { margin: 0 0 0.75rem; }
+  .site-footer-links { list-style: none; margin: 0; padding: 0; }
+  .site-footer-links li { margin: 0 0 0.4rem; }
+  .site-footer a { color: #d8d8d8; text-decoration: none; }
+  .site-footer a:hover, .site-footer a:focus { color: #ed8936; text-decoration: underline; }
+  .site-footer-lilith { display: inline-flex; align-items: center; gap: 0.6rem; margin-top: 1rem; }
+  .site-footer-lilith img { width: 72px; height: auto; border-radius: 4px; display: block; }
+  .site-footer-bottom {
+    max-width: 64rem; margin: 0 auto; padding: 1rem;
+    border-top: 1px solid #333; font-size: 0.85rem; color: #a0aec0;
+  }
+</style>

@@ -3,7 +3,8 @@
 {{ end }}
 
 {{ define "main" }}
-<main class="pb7" role="main">
+{{ partial "hero.html" . }}
+<main class="pb4" role="main">
   <div class="mw8 center ph3 mt4">
     <!-- Kaksisarakkeinen flex-asettelu -->
     <div class="flex-l justify-between">
@@ -76,21 +77,6 @@
           <span class="db f7 gray mt2">Opi perusteet tai hio tekniikkasi huippuunsa!</span>
         </div>
 
-        <!-- Sosiaalisen median kuvakkeet -->
-        <div class="mb4 f4 flex items-center justify-between gray">
-          <a href="https://www.youtube.com/channel/UCE6n1IQmTENcI9eXnf7FIKQ" target="_blank" class="link gray hover-blue" title="YouTube">▶</a>
-          <a href="https://www.facebook.com/huuliharppukoulujanneojajarvi" target="_blank" class="link gray hover-blue" title="Facebook">ⓕ</a>
-          <a href="https://www.instagram.com/janneojajarvi/" target="_blank" class="link gray hover-blue" title="Instagram">📷</a>
-          <a href="https://huuliharppukoulu.tumblr.com/" target="_blank" class="link gray hover-blue" title="Tumblr">t</a>
-          <a href="https://twitter.com/janneojajarvi" target="_blank" class="link gray hover-blue" title="X (Twitter)">𝕏</a>
-        </div>
-
-        <!-- Osuuskunta Lilith -logokuva -->
-        <div class="mt4 pt3 bt b--black-10">
-          <a href="https://lilith.fi" target="_blank" class="link dim db">
-            <img src="/huuliharppufi/wp-content/uploads/2020/08/lilithlogo2.jpg" alt="Osuuskunta Lilith" style="max-width: 180px; height: auto; display: block;" />
-          </a>
-        </div>
       </aside>
 
     </div>

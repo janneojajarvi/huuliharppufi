@@ -3,25 +3,29 @@
     <a href="/huuliharppufi/" class="link white-90 hover-silver fs-6 fw7">
       {{ .Site.Title }}
     </a>
-    <span style="font-size: 0.85rem; color: #a0aec0; margin-left: 10px;">
-      | {{ .Site.Params.tagline }}
-    </span>
+    {{ with .Site.Params.tagline }}
+    <span style="font-size: 0.85rem; color: #a0aec0; margin-left: 10px;">| {{ . }}</span>
+    {{ end }}
   </div>
 
-  <div style="margin-top: 4px; margin-bottom: 16px; font-size: 0.85rem; display: flex; align-items: center; gap: 12px;">
+  <div class="site-lang" style="margin-top: 4px; margin-bottom: 16px; font-size: 0.85rem; display: flex; align-items: center; gap: 12px;">
     <a href="/huuliharppufi/" style="color: {{ if eq .Site.Language.Lang "fi" }}#ed8936{{ else }}white{{ end }}; text-decoration: underline;">Suomeksi</a>
     <a href="/huuliharppufi/en/" style="color: {{ if eq .Site.Language.Lang "en" }}#ed8936{{ else }}white{{ end }}; text-decoration: underline;">English 🇬🇧</a>
   </div>
 
-  <nav class="w-100">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="{{ if eq .Site.Language.Lang "fi" }}Valikko{{ else }}Menu{{ end }}">
+    <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+  </button>
+
+  <nav class="w-100 site-nav" id="site-nav">
     <ul class="custom-nav-menu">
       {{ if eq .Site.Language.Lang "fi" }}
-        <li class="custom-nav-item"><a href="/huuliharppufi/" class="link white-90 hover-silver fs-6 fw7">ETUSIVU</a></li>
+        <li class="custom-nav-item"><a href="/huuliharppufi/" class="link white-90 hover-silver fs-6 fw7{{ if eq $.RelPermalink "/huuliharppufi/" }} nav-active{{ end }}">ETUSIVU</a></li>
 
         <li class="custom-nav-item has-dropdown">
-          <a href="/huuliharppufi/huuliharppu/" class="link white-90 hover-silver fs-6 fw7">HUULIHARPPU ˅</a>
+          <a href="/huuliharppufi/huuliharppu/" class="link white-90 hover-silver fs-6 fw7{{ if or (hasPrefix $.RelPermalink "/huuliharppufi/huuliharppu/") (hasPrefix $.RelPermalink "/huuliharppufi/tietoa-huuliharpusta/") (hasPrefix $.RelPermalink "/huuliharppufi/huuliharpun-huolto-ja-saato/") (hasPrefix $.RelPermalink "/huuliharppufi/huuliharpun-rakenne-ja-toiminta/") }} nav-active{{ end }}">HUULIHARPPU ˅</a>
           <ul class="custom-dropdown">
-            <li><a href="/huuliharppufi/huuliharppu/" style="font-weight: bold; border-bottom: 1px solid #eee; padding-bottom: 6px; margin-bottom: 4px;">Tietoa huuliharpusta</a></li>
+            <li><a href="/huuliharppufi/huuliharppu/" class="dropdown-first">Tietoa huuliharpusta</a></li>
             <li><a href="/huuliharppufi/oppimateriaali/vinkkeja-huuliharpun-ostoon/">Vinkkejä huuliharpun ostoon</a></li>
             <li><a href="/huuliharppufi/huuliharpun-huolto-ja-saato/">Huuliharpun huolto ja säätö</a></li>
             <li><a href="/huuliharppufi/huuliharpun-rakenne-ja-toiminta/">Huuliharpun rakenne ja toiminta</a></li>
@@ -31,9 +35,9 @@
         </li>
 
         <li class="custom-nav-item has-dropdown">
-          <a href="/huuliharppufi/oppimateriaali/" class="link white-90 hover-silver fs-6 fw7">OPPIMATERIAALI ˅</a>
+          <a href="/huuliharppufi/oppimateriaali/" class="link white-90 hover-silver fs-6 fw7{{ if (hasPrefix $.RelPermalink "/huuliharppufi/oppimateriaali/") }} nav-active{{ end }}">OPPIMATERIAALI ˅</a>
           <ul class="custom-dropdown">
-            <li><a href="/huuliharppufi/oppimateriaali/" style="font-weight: bold; border-bottom: 1px solid #eee; padding-bottom: 6px; margin-bottom: 4px;">Oppimateriaali</a></li>
+            <li><a href="/huuliharppufi/oppimateriaali/" class="dropdown-first">Oppimateriaali</a></li>
             <li><a href="/huuliharppufi/oppimateriaali/soittotekniikka/">Soittotekniikka</a></li>
             <li><a href="/huuliharppufi/oppimateriaali/huuliharppunuottien-luku/">Huuliharppunuottien luku</a></li>
             <li><a href="/huuliharppufi/oppimateriaali/soittotekniikka/soittoasemat/">Soittoasemat</a></li>
@@ -42,9 +46,9 @@
         </li>
 
         <li class="custom-nav-item has-dropdown">
-          <a href="/huuliharppufi/kappaleet-harjoitukset/" class="link white-90 hover-silver fs-6 fw7">KAPPALEET & HARJOITUKSET ˅</a>
+          <a href="/huuliharppufi/kappaleet-harjoitukset/" class="link white-90 hover-silver fs-6 fw7{{ if or (hasPrefix $.RelPermalink "/huuliharppufi/kappaleet-harjoitukset/") (hasPrefix $.RelPermalink "/huuliharppufi/kappaleet-ja-harjoitukset/") (hasPrefix $.RelPermalink "/huuliharppufi/harpputunefinder/") }} nav-active{{ end }}">KAPPALEET & HARJOITUKSET ˅</a>
           <ul class="custom-dropdown">
-            <li><a href="/huuliharppufi/kappaleet-harjoitukset/" style="font-weight: bold; border-bottom: 1px solid #eee; padding-bottom: 6px; margin-bottom: 4px;">Ohjelmistoa ja harjoituksia</a></li>
+            <li><a href="/huuliharppufi/kappaleet-harjoitukset/" class="dropdown-first">Ohjelmistoa ja harjoituksia</a></li>
             <li><a href="/huuliharppufi/harpputunefinder/">Harpputunefinder</a></li>
             <li><a href="/huuliharppufi/lisamateriaalia/">Lisämateriaalia</a></li>
             <li><a href="/huuliharppufi/trad-tune-of-the-week/">Viikon perinnekappale</a></li>
@@ -52,9 +56,9 @@
         </li>
 
         <li class="custom-nav-item has-dropdown">
-          <a href="/huuliharppufi/linkit/" class="link white-90 hover-silver fs-6 fw7">LINKIT ˅</a>
+          <a href="/huuliharppufi/linkit/" class="link white-90 hover-silver fs-6 fw7{{ if (hasPrefix $.RelPermalink "/huuliharppufi/linkit/") }} nav-active{{ end }}">LINKIT ˅</a>
           <ul class="custom-dropdown">
-            <li><a href="/huuliharppufi/linkit/" style="font-weight: bold; border-bottom: 1px solid #eee; padding-bottom: 6px; margin-bottom: 4px;">Linkit</a></li>
+            <li><a href="/huuliharppufi/linkit/" class="dropdown-first">Linkit</a></li>
             <li><a href="/huuliharppufi/huuliharpun-kustomoijat/">Huuliharpun kustomoijat ja korjaajat</a></li>
             <li><a href="/huuliharppufi/oppimateriaali/harjoittelun-tueksi-ohjelmia/">Harjoittelun tueksi ohjelmia</a></li>
             <li><a href="/huuliharppufi/kuunteluvinkkeja/">Kuunteluvinkkejä</a></li>
@@ -62,9 +66,9 @@
         </li>
 
         <li class="custom-nav-item has-dropdown">
-          <a href="/huuliharppufi/oppitunnit/" class="link white-90 hover-silver fs-6 fw7">OPPITUNNIT ˅</a>
+          <a href="/huuliharppufi/oppitunnit/" class="link white-90 hover-silver fs-6 fw7{{ if or (hasPrefix $.RelPermalink "/huuliharppufi/oppitunnit/") (hasPrefix $.RelPermalink "/huuliharppufi/etaopetus/") (hasPrefix $.RelPermalink "/huuliharppufi/hinnat/") (hasPrefix $.RelPermalink "/huuliharppufi/huuliharppukurssit/") }} nav-active{{ end }}">OPPITUNNIT ˅</a>
           <ul class="custom-dropdown">
-            <li><a href="/huuliharppufi/oppitunnit/" style="font-weight: bold; border-bottom: 1px solid #eee; padding-bottom: 6px; margin-bottom: 4px;">Oppitunnit</a></li>
+            <li><a href="/huuliharppufi/oppitunnit/" class="dropdown-first">Oppitunnit</a></li>
             <li><a href="/huuliharppufi/etaopetus/">Etäopetus</a></li>
             <li><a href="/huuliharppufi/opetuksen-aihealueet/">Opetuksen aihealueet</a></li>
             <li><a href="/huuliharppufi/hinnat/">Hinnat</a></li>
@@ -73,24 +77,24 @@
           </ul>
         </li>
 
-        <li class="custom-nav-item"><a href="/huuliharppufi/kontakti/" class="link white-90 hover-silver fs-6 fw7">KONTAKTI</a></li>
-        <li class="custom-nav-item"><a href="/huuliharppufi/tekijasta/" class="link white-90 hover-silver fs-6 fw7">TEKIJÄSTÄ</a></li>
+        <li class="custom-nav-item"><a href="/huuliharppufi/kontakti/" class="link white-90 hover-silver fs-6 fw7{{ if (hasPrefix $.RelPermalink "/huuliharppufi/kontakti/") }} nav-active{{ end }}">KONTAKTI</a></li>
+        <li class="custom-nav-item"><a href="/huuliharppufi/tekijasta/" class="link white-90 hover-silver fs-6 fw7{{ if (hasPrefix $.RelPermalink "/huuliharppufi/tekijasta/") }} nav-active{{ end }}">TEKIJÄSTÄ</a></li>
 
       {{ else }}
-        <li class="custom-nav-item"><a href="/huuliharppufi/en/" class="link white-90 hover-silver fs-6 fw7">HOME</a></li>
+        <li class="custom-nav-item"><a href="/huuliharppufi/en/" class="link white-90 hover-silver fs-6 fw7{{ if eq $.RelPermalink "/huuliharppufi/en/" }} nav-active{{ end }}">HOME</a></li>
         <li class="custom-nav-item has-dropdown">
-          <a href="/huuliharppufi/en/harmonica-lessons-by-janne-ojajarvi/" class="link white-90 hover-silver fs-6 fw7">LESSONS ˅</a>
+          <a href="/huuliharppufi/en/harmonica-lessons-by-janne-ojajarvi/" class="link white-90 hover-silver fs-6 fw7{{ if or (hasPrefix $.RelPermalink "/huuliharppufi/en/harmonica-lessons-by-janne-ojajarvi/") (hasPrefix $.RelPermalink "/huuliharppufi/en/online-lessons/") }} nav-active{{ end }}">LESSONS ˅</a>
           <ul class="custom-dropdown">
-            <li><a href="/huuliharppufi/en/harmonica-lessons-by-janne-ojajarvi/" style="font-weight: bold; border-bottom: 1px solid #eee; padding-bottom: 6px; margin-bottom: 4px;">Harmonica Lessons</a></li>
+            <li><a href="/huuliharppufi/en/harmonica-lessons-by-janne-ojajarvi/" class="dropdown-first">Harmonica Lessons</a></li>
             <li><a href="/huuliharppufi/en/online-lessons/">Online lessons</a></li>
           </ul>
         </li>
-        <li class="custom-nav-item"><a href="/huuliharppufi/en/exercises-and-tunes-for-diatonic-harmonica/" class="link white-90 hover-silver fs-6 fw7">EXERCISES AND TUNES</a></li>
-        <li class="custom-nav-item"><a href="/huuliharppufi/en/tips-for-buying-your-first-harmonica/" class="link white-90 hover-silver fs-6 fw7">TIPS FOR BUYING</a></li>
-        <li class="custom-nav-item"><a href="/huuliharppufi/en/harptunefinder/" class="link white-90 hover-silver fs-6 fw7">HARPTUNEFINDER</a></li>
-        <li class="custom-nav-item"><a href="/huuliharppufi/en/about-janne-ojajarvi/" class="link white-90 hover-silver fs-6 fw7">ABOUT</a></li>
-        <li class="custom-nav-item"><a href="/huuliharppufi/en/links/" class="link white-90 hover-silver fs-6 fw7">LINKS</a></li>
-        <li class="custom-nav-item"><a href="/huuliharppufi/en/contact/" class="link white-90 hover-silver fs-6 fw7">CONTACT</a></li>
+        <li class="custom-nav-item"><a href="/huuliharppufi/en/exercises-and-tunes-for-diatonic-harmonica/" class="link white-90 hover-silver fs-6 fw7{{ if (hasPrefix $.RelPermalink "/huuliharppufi/en/exercises-and-tunes-for-diatonic-harmonica/") }} nav-active{{ end }}">EXERCISES AND TUNES</a></li>
+        <li class="custom-nav-item"><a href="/huuliharppufi/en/tips-for-buying-your-first-harmonica/" class="link white-90 hover-silver fs-6 fw7{{ if (hasPrefix $.RelPermalink "/huuliharppufi/en/tips-for-buying-your-first-harmonica/") }} nav-active{{ end }}">TIPS FOR BUYING</a></li>
+        <li class="custom-nav-item"><a href="/huuliharppufi/en/harptunefinder/" class="link white-90 hover-silver fs-6 fw7{{ if (hasPrefix $.RelPermalink "/huuliharppufi/en/harptunefinder/") }} nav-active{{ end }}">HARPTUNEFINDER</a></li>
+        <li class="custom-nav-item"><a href="/huuliharppufi/en/about-janne-ojajarvi/" class="link white-90 hover-silver fs-6 fw7{{ if (hasPrefix $.RelPermalink "/huuliharppufi/en/about-janne-ojajarvi/") }} nav-active{{ end }}">ABOUT</a></li>
+        <li class="custom-nav-item"><a href="/huuliharppufi/en/links/" class="link white-90 hover-silver fs-6 fw7{{ if (hasPrefix $.RelPermalink "/huuliharppufi/en/links/") }} nav-active{{ end }}">LINKS</a></li>
+        <li class="custom-nav-item"><a href="/huuliharppufi/en/contact/" class="link white-90 hover-silver fs-6 fw7{{ if (hasPrefix $.RelPermalink "/huuliharppufi/en/contact/") }} nav-active{{ end }}">CONTACT</a></li>
       {{ end }}
     </ul>
   </nav>
@@ -110,12 +114,51 @@
   .custom-dropdown li a:hover { background: #f1f1f1; color: #ed8936 !important; }
   .custom-nav-item.has-dropdown:hover .custom-dropdown { display: block; }
   .custom-nav-item.has-dropdown.open .custom-dropdown { display: block; }
+
+  .custom-dropdown li a.dropdown-first { border-bottom: 1px solid #eee; padding-bottom: 6px; margin-bottom: 4px; }
+  .custom-nav-item > a.nav-active { color: #ed8936 !important; box-shadow: inset 0 -3px 0 #ed8936; }
+  .nav-toggle { display: none; }
+  @media screen and (max-width: 860px) {
+    .site-header { position: relative; padding-top: 1rem; padding-bottom: 1rem; }
+    .site-lang { margin-bottom: 0 !important; }
+    .nav-toggle {
+      display: flex; flex-direction: column; justify-content: center; gap: 5px;
+      position: absolute; top: 0.9rem; right: 1rem;
+      width: 44px; height: 44px; padding: 10px;
+      background: transparent; border: 1px solid #555; border-radius: 6px; cursor: pointer;
+    }
+    .nav-toggle-bar { display: block; height: 2px; background: #fff; border-radius: 2px; }
+    .site-nav { display: none; margin-top: 1rem; }
+    .site-nav.open { display: block; }
+    .custom-nav-menu { flex-direction: column; gap: 0; }
+    .custom-nav-item { border-top: 1px solid #333; }
+    .custom-nav-item > a { display: block; padding: 0.85rem 0.25rem; }
+    .custom-nav-item > a.nav-active { box-shadow: inset 3px 0 0 #ed8936; padding-left: 0.75rem; }
+    .custom-dropdown {
+      position: static; min-width: 0; box-shadow: none; border-radius: 0;
+      background: #1c1c1c; padding: 0 0 0.5rem 1rem;
+    }
+    .custom-dropdown li a { color: #e8e8e8 !important; padding: 0.7rem 0.5rem; font-size: 1rem; }
+    .custom-dropdown li a:hover { background: #2a2a2a; }
+    .custom-dropdown li a.dropdown-first { border-bottom: 1px solid #333; }
+    .custom-nav-item.has-dropdown:hover .custom-dropdown { display: none; }
+    .custom-nav-item.has-dropdown.open .custom-dropdown { display: block; }
+  }
 </style>
 
 <script>
+  var navToggle = document.querySelector('.nav-toggle');
+  var siteNav = document.getElementById('site-nav');
+  if (navToggle && siteNav) {
+    navToggle.addEventListener('click', function() {
+      var open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
   document.querySelectorAll('.custom-nav-item.has-dropdown > a').forEach(function(item) {
     item.addEventListener('click', function(e) {
-      if (window.matchMedia('(hover: none)').matches) {
+      if (window.matchMedia('(hover: none)').matches || window.innerWidth <= 860) {
         const parentLi = this.parentElement;
         if (!parentLi.classList.contains('open')) {
           e.preventDefault();
