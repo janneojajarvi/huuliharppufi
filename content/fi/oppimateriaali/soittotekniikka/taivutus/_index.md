@@ -56,7 +56,7 @@ Omassa opetuksessani käytän apuna seuraavanlaisia mielikuvaharjoitteita:
 
 ### Bluesharpun interaktiivinen taivutuskaavio
 
-Harjoittele perustaivutuksia ja tutki, mistä rei'istä taivutusäänet löytyvät eri sävellajeissa interaktiivisella taivutuskaaviolla.
+Harjoittele perustaivutuksia ja tutki, mistä rei'istä taivutusäänet löytyvät eri sävellajeissa interaktiivisella taivutuskaaviolla. Puhallusnuotit löytyvät sinisistä napeista ja imunuotit oransseista. Imutaivutusnuotit löytyvät punaisista napeista ja puhallustaivutukset vihreistä.
 
 {{< bendingtool2_fi >}}
 
