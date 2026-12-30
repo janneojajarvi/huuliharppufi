@@ -16,7 +16,7 @@ Already learnt this? Check for more tunes here
 
 [Tunes and exercises for blues harp](/huuliharppufi/exercises-and-tunes-for-diatonic-harmonica/), or here:
 
-[/harptunefinder/](/huuliharppufi/harptunefinder/)
+[Harptunefinder](/huuliharppufi/en/harptunefinder/)
 
 PS. kuuntele täältä Janne Ojajärven soittamat huuliharput "Kometen kommer"-TV-animaatiossa, jossa Tove Jansson on itse kertojana: [https://arenan.yle.fi/1-77098902](https://arenan.yle.fi/1-77098902)
 
