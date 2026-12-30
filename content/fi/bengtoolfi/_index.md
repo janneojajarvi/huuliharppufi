@@ -8,4 +8,4 @@ description: "Interaktiivinen taivutustyökalu huuliharpulle: harjoittele taivut
 
 {{< bendingtool_fi >}}
 
-Puhallusnuotit löytyvät sinisistä napeista ja imunuotit oransseista. Imutaivutusnuotit löytyvät punaisista napeista ja puhallustaivutukset vihreistä.
+Harjoittele taivutuksia ja ylitaivutuksia ja tutki bluesharpun koko äänialaa interaktiivisella taivutuskaaviolla. Kaaviosta näet, mistä rei'istä ylitaivutukset löytyvät eri sävellajeissa. Puhallusnuotit löytyvät sinisistä napeista ja imunuotit oransseista. Perustaivutukset löytyvät punaisista napeista (imutaivutukset) ja vihreistä napeista (puhallustaivutukse). Ylitaivutukset löytyvät violeteista napeista
