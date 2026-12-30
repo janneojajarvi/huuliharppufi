@@ -12,6 +12,6 @@ Nuuska Muikkusen tanssimelodia / Snufkin dance melody with blues harp without be
 
 Säv./Comp. Sumio Shiratori, sov./arr. Janne Ojajärvi
 
-Nuotti & tabulatuurit / Sheet & tabs: [/snufkinsheets/](/snufkinsheets/)
+[Nuotti & tabulatuurit / Sheet & tabs](/huuliharppufi/snufkinsheets/)
 
 #harmonica #bluesharp #onlinelessons #skypelessons #snufkin #nuuskamuikkunen #huuliharppu #bluesharppu #huuliharppuopetus #etäsoittotunnit #moomin
