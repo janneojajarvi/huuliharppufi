@@ -7,3 +7,5 @@ description: "Interaktiivinen taivutustyökalu huuliharpulle: harjoittele perust
 ---
 
 {{< bendingtool2_fi >}}
+
+Puhallusnuotit löytyvät sinisistä napeista ja imunuotit oransseista. Imutaivutusnuotit löytyvät punaisista napeista ja puhallustaivutukset vihreistä.
