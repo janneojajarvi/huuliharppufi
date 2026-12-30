@@ -42,7 +42,7 @@ Ylitaivutusten sointi eroaa hieman perustaivutuksista, sekä taivuttamattomasta 
 
 ### Interaktiivinen taivutustyökalu
 
-Harjoittele taivutuksia ja ylitaivutuksia ja tutki bluesharpun koko äänialaa interaktiivisella taivutuskaaviolla. Kaaviosta näet, mistä rei'istä ylitaivutukset löytyvät eri sävellajeissa.
+Harjoittele taivutuksia ja ylitaivutuksia ja tutki bluesharpun koko äänialaa interaktiivisella taivutuskaaviolla. Kaaviosta näet, mistä rei'istä ylitaivutukset löytyvät eri sävellajeissa. Puhallusnuotit löytyvät sinisistä napeista ja imunuotit oransseista. Perustaivutukset löytyvät punaisista napeista (imutaivutukset) ja vihreistä napeista (puhallustaivutukse). Ylitaivutukset löytyvät violeteista napeista.
 
 {{< bendingtool_fi >}}
 
