@@ -7,7 +7,7 @@ description: "Ota yhteyttä huuliharppusoittaja ja -opettaja Janne Ojajärveen. 
 ---
 
 <div class="notice-card">
-<p>Janne Ojajärven soittotuntien tilanne 6.7.2026 -&gt; uusille oppilaille tilaa 1.11.2026 alkaen. Muita opettajia/kursseja kannattaa tiedustella kansalaisopistojen ja työväenopistojen sekä Suomen <a href="https://www.suomenhuuliharpistit.fi/">Huuliharpistit ry</a>:n kautta.</p>
+<p>Janne Ojajärven soittotuntien tilanne 1.1.2027 -&gt; uusille oppilaille tilaa 1.1.2028 alkaen. Muita opettajia/kursseja kannattaa tiedustella kansalaisopistojen ja työväenopistojen sekä Suomen <a href="https://www.suomenhuuliharpistit.fi/">Huuliharpistit ry</a>:n kautta.</p>
 <p>Lisätietoa Janne Ojajärven soittotunneista <a href="/huuliharppufi/oppitunnit/"><strong>tästä linkistä.</strong></a></p>
 </div>
 
