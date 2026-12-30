@@ -14,7 +14,7 @@ Janne Ojajärvi jättää persoonallisen jälkensä huuliharpun ja pitkähuilun 
 
 Janne Ojajärvi on pohjoiskarjalaisjuurinen kansanmuusikko, joka on alati uusien sointivärien ja ilmaisukeinojen perässä erilaisten työvälineiden kanssa kuten monenlaiset soittimet ja ihmisäänen erilaiset käyttötavat, kuten kurkkulaulu.
 
-Janne valmistui keväällä 2019 musiikin maisteriksi Taideyliopiston Sibelius-akatemian kansanmusiikin aineryhmästä pääsoittiminaan huuliharput ja pitkähuilut. Hän soittaa mm. yhtyeissä Trio Beoir, Hurja Halla, Ojajärvi Blom Ojajärvi ja Yhden penkin pojat.
+Janne valmistui keväällä 2019 musiikin maisteriksi Taideyliopiston Sibelius-akatemian kansanmusiikin aineryhmästä pääsoittiminaan huuliharput ja pitkähuilut. Hän soittaa mm. yhtyeissä Hurja Halla, Ritva Nero, Trio Beoir, Ojajärvi Blom Ojajärvi ja Yhden penkin pojat.
 
 Soolo- ja yhtyetyöskentelyn lisäksi Janne on ollut osa erilaisia monitaiteellisia projekteja. Vuonna 2016 sai ensi-iltansa nykysirkusteos Kiven aika, jossa Janne on osa teoksen äänimaailman luovaa kolmihenkistä lauluyhtyettä. Keväällä 2017 esitetyn nykyteatteriteoksen “Karavaani 2017” musiikillisena selkärankana toimineessa yhtyeessä Janne toi oman osansa äänimaailmaan huuliharpuilla, trumpetilla, kurkkulaululla, laululla, pitkähuilulla, munniharpulla ja perkussiosoittimilla.
 
