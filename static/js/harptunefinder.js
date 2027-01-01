@@ -206,10 +206,12 @@ window.onload = function() {
     
     // Copyright: Janne Ojajärvi www.huuliharppu.fi
 
-    function updateLanguage(lang) {
+    function updateLanguage(lang, saveChoice) {
         const t = translations[lang];
-                
-        localStorage.setItem('prefLang', lang);
+
+        // Vain käyttäjän oma kielivalinta tallennetaan; sivun kieli
+        // oletuksena ei saa lukita työkalua siihen kieleen toisella sivulla.
+        if (saveChoice) localStorage.setItem('prefLang', lang);
         
         if(document.getElementById('labelSettings')) document.getElementById('labelSettings').innerText = t.settings;
         if(document.getElementById('labelFilter')) document.getElementById('labelFilter').innerHTML = `<strong>${t.filter}</strong>`;
@@ -253,8 +255,8 @@ window.onload = function() {
     }
 
     // Kytketään napit
-    document.getElementById('langFi').onclick = () => updateLanguage('fi');
-    document.getElementById('langEn').onclick = () => updateLanguage('en');
+    document.getElementById('langFi').onclick = () => updateLanguage('fi', true);
+    document.getElementById('langEn').onclick = () => updateLanguage('en', true);
 
     // Ladataan tallennettu kieli tai oletus
     const savedLang = localStorage.getItem('prefLang') || (document.documentElement.lang === 'en' ? 'en' : 'fi');
