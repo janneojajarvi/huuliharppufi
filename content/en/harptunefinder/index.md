@@ -2,11 +2,14 @@
 title: "Find, Convert, and Play: The Ultimate Tool for Harmonica Players!"
 date: 2026-03-24T00:00:00+02:00
 draft: false
+layout: "harptunefinder"
 description: "The ultimate tool for finding folk tunes and harmonica tablature. Search melodies and discover traditional tunes instantly."
 ---
 
-  <p>Have you ever found the perfect folk tune but struggled to figure out how to play it on your harmonica? I’ve developed a specialized tool designed to take the guesswork out of the process.</p> 
-  <p>With <a href="https://janneojajarvi.github.io/harptunefinder/">this application</a>, you can search thousands of tunes directly from <strong>TheSession.org</strong> and <strong>Folkwiki</strong> and instantly convert them into clear sheet music with harmonica tablature.</p> 
+  <p>Have you ever found the perfect folk tune but struggled to figure out how to play it on your harmonica? I’ve developed a specialized tool designed to take the guesswork out of the process.</p>
+  <p>With the tool below, you can search thousands of tunes directly from <strong>TheSession.org</strong> and <strong>Folkwiki</strong> and instantly convert them into clear sheet music with harmonica tablature.</p>
+
+{{< harptunefinder >}}
   
   <h3 style="color:#2c3e50;margin-top:25px">Key Features:</h3> 
   <ul style="list-style-type:none;padding-left:0"> 
@@ -17,8 +20,7 @@ description: "The ultimate tool for finding folk tunes and harmonica tablature. 
     <li style="margin-bottom:10px"><strong>🔊 Audio Playback &amp; 📄 PDF Export:</strong> Master the rhythm and practice offline.</li> 
   </ul> 
   
-  <p>Try it here: <a target="_blank" rel="noopener" href="https://janneojajarvi.github.io/harptunefinder/">https://janneojajarvi.github.io/harptunefinder/</a></p> 
-</div>
+  <p>The tool is also available as a <a target="_blank" rel="noopener" href="https://janneojajarvi.github.io/harptunefinder/">standalone page</a>.</p>
 
 <hr style="margin: 40px 0; border: 0; border-top: 1px solid #eaeaea;">
 

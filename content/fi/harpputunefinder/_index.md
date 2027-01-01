@@ -10,7 +10,7 @@ description: "Löydä kansanmusiikkikappaleet ja tabulatuurit vaivattomasti Harp
 
 Mistä löytyisi huuliharpulla soitettavia kappaleita, joissa ei tarvita taivutustekniikoita? Mistä saisi niihin nuotit, tabulatuurit ja kuunneltavan ääninäytteen? Miten osaan valita oikean sävellajin huuliharpun? Olen kehittänyt erikoistyökalun, joka auttaa näissä pohdinnoissa.
 
-[Tällä sovelluksella](https://janneojajarvi.github.io/harptunefinder/) voit hakea tuhansia kappaleita suoraan **TheSession.org**- ja **Folkwiki**-palveluista ja muuntaa ne välittömästi nuoteiksi huuliharpputabulatuureilla varustettuna. Jos nuotinluku ei vielä onnistu niin tällä voit myös kuunnella kappaleen ja soittaa tabulatuurien avulla mukana valitsemallasi tempolla. Toistaiseksi haku rajoittuu näihin tietokantoihin, joista löytyy pääosin perinnemusiikkia mm. Irlannista, Englannista, Skotlannista ja Ruotsista  (vinkkaa toki minulle muista avoimista abc-nuottien tietokannoista!).  
+[Tällä sovelluksella](/huuliharppufi/harptunefinder/) voit hakea tuhansia kappaleita suoraan **TheSession.org**- ja **Folkwiki**-palveluista ja muuntaa ne välittömästi nuoteiksi huuliharpputabulatuureilla varustettuna. Jos nuotinluku ei vielä onnistu niin tällä voit myös kuunnella kappaleen ja soittaa tabulatuurien avulla mukana valitsemallasi tempolla. Toistaiseksi haku rajoittuu näihin tietokantoihin, joista löytyy pääosin perinnemusiikkia mm. Irlannista, Englannista, Skotlannista ja Ruotsista  (vinkkaa toki minulle muista avoimista abc-nuottien tietokannoista!).  
 
 
 
@@ -25,13 +25,13 @@ Mistä löytyisi huuliharpulla soitettavia kappaleita, joissa ei tarvita taivutu
     <li><strong>Tulosta PDF-muodossa:</strong> Tulosta nuotti tabulatuureineen pdf-muodossa.</li>
 </ul>
 
-<p>Kokeile tästä: <a href="https://janneojajarvi.github.io/harptunefinder/" target="_blank" rel="noreferrer noopener">https://janneojajarvi.github.io/harptunefinder/</a></p>
+<p>Kokeile tästä: <a href="/huuliharppufi/harptunefinder/">HarpTuneFinder-työkalu</a></p>
 
 <h5>Jaa muille soittajille:</h5>
 <div style="display: flex; gap: 15px; margin-bottom: 20px;">
-    <a href="https://www.facebook.com/sharer/sharer.php?u=https://janneojajarvi.github.io/harptunefinder/" target="_blank" rel="noopener">Facebook</a>
-    <a href="https://twitter.com/intent/tweet?url=https://janneojajarvi.github.io/harptunefinder/" target="_blank" rel="noopener">X (Twitter)</a>
-    <a href="https://api.whatsapp.com/send?text=https://janneojajarvi.github.io/harptunefinder/" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https://janneojajarvi.github.io/huuliharppufi/harptunefinder/" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://twitter.com/intent/tweet?url=https://janneojajarvi.github.io/huuliharppufi/harptunefinder/" target="_blank" rel="noopener">X (Twitter)</a>
+    <a href="https://api.whatsapp.com/send?text=https://janneojajarvi.github.io/huuliharppufi/harptunefinder/" target="_blank" rel="noopener">WhatsApp</a>
 </div>
 
 <hr>
